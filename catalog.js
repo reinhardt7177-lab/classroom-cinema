@@ -1,5 +1,5 @@
 const curriculumSource = 'https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0&m=0404&opType=N&s=moe&statusYN=W';
-const checkedOn = '2026.11.21';
+const checkedOn = '2026.11.29';
 
 const platforms = {
   "netflix": {
@@ -236,7 +236,7 @@ const films = [
     "id": "our-world",
     "title": "우리들",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81190728",
+    "url": "https://www.netflix.com/watch/81190728",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 4~6학년",
@@ -315,7 +315,7 @@ const films = [
     "id": "film-80993016",
     "title": "로알드 달의 뮤지컬 마틸다",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/80993016",
+    "url": "https://www.netflix.com/watch/80993016",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 3~4학년",
@@ -332,8 +332,8 @@ const films = [
     "description": "책을 좋아하는 마틸다는 가혹한 교장이 있는 학교로 간다. 마틸다는 자신을 믿어 주는 선생님과 친구들을 만나 학교를 바꾸려 한다.",
     "education": "영화에서 불공평한 학교 규칙을 하나 찾아요. 우리 반 모두에게 똑같이 적용되는 새 규칙을 만들어요.",
     "meta": "넷플릭스 · 뮤지컬 영화 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 122,
+    "duration": "122분",
     "rating": "전체관람가",
     "goal": "학생을 대하는 두 어른의 모습을 비교하고, 학생의 이야기를 듣는 규칙을 쓸 수 있어요.",
     "before": "교실에서 두 학생이 다퉜어요. 선생님이 무엇을 먼저 물어보면 좋을까요?",
@@ -343,13 +343,18 @@ const films = [
     "observation": "학생이 겪은 일을 근거로 새 규칙의 필요성을 보여 주는지 살펴봐요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.netflix.com/tudum/roald-dahls-matilda-the-musical"
+      }
+    ]
   },
   {
     "id": "film-81218917",
     "title": "레오",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81218917",
+    "url": "https://www.netflix.com/watch/81218917",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 5~6학년",
@@ -366,8 +371,8 @@ const films = [
     "description": "교실에서 오래 지낸 도마뱀 레오는 밖으로 나갈 궁리를 하다가 졸업을 앞둔 아이들의 고민을 하나씩 듣게 된다.",
     "education": "아이의 고민과 레오의 조언을 짝지어 살펴요. 다음 날 두 인물이 주고받을 쪽지를 상상해 써요.",
     "meta": "넷플릭스 · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 107,
+    "duration": "107분",
     "rating": "전체관람가",
     "goal": "아이의 걱정과 레오의 말을 연결해, 다음 만남에서 주고받을 쪽지를 쓸 수 있어요.",
     "before": "졸업을 앞둔 아이가 레오에게 쪽지를 건네요. 어떤 걱정이 적혀 있을까요?",
@@ -377,13 +382,18 @@ const films = [
     "observation": "답장에 아이가 말한 걱정이 반영되고 그에 어울리는 반응을 그렸는지 살펴봐요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.netflix.com/tudum/leo"
+      }
+    ]
   },
   {
     "id": "film-81153694",
     "title": "위시 드래곤",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81153694",
+    "url": "https://www.netflix.com/watch/81153694",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 3~4학년",
@@ -400,8 +410,8 @@ const films = [
     "description": "옛 친구를 다시 만나려는 딘은 찻주전자에 사는 용에게서 소원을 이룰 기회를 얻고, 자신이 정말 바라는 것이 무엇인지 돌아본다.",
     "education": "소원으로 얻은 것과 딘이 친구를 위해 직접 한 일을 구별해요. 둘의 우정을 보여 주는 소원을 상상해요.",
     "meta": "넷플릭스 · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 98,
+    "duration": "98분",
     "rating": "전체관람가",
     "goal": "딘이 친구를 위해 한 일을 바탕으로, 우정을 담은 새 소원을 상상할 수 있어요.",
     "before": "찻주전자 속 용에게 소원을 빌어요. 친구와 함께할 시간과 멋진 선물 중 무엇을 빌까요?",
@@ -411,7 +421,12 @@ const films = [
     "observation": "새 소원과 친구의 반응이 딘이 소중히 여긴 것과 이어지는지 살펴봐요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Wish_Dragon"
+      }
+    ]
   },
   {
     "id": "film-4f2c48ef-b3f9-4422-9feb-011a17ff2afb",
@@ -434,8 +449,8 @@ const films = [
     "description": "랄프와 바넬로피는 고장 난 게임의 부품을 찾으려고 인터넷으로 들어간다. 낯선 세상에서 두 친구는 서로의 선택도 마주한다.",
     "education": "랄프의 기분을 바꾼 댓글을 살펴봐요. 사람을 놀리는 말과 영상에 대한 의견을 나눠 보고 댓글을 다시 써요.",
     "meta": "디즈니+ · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 122,
+    "duration": "122분",
     "rating": "전체관람가",
     "goal": "랄프가 댓글을 읽은 뒤의 변화를 살피고, 만든 사람에게 도움이 되는 댓글을 쓸 수 있어요.",
     "before": "상상 속 영상에 아쉬운 점이 있어요. 만든 사람이 고쳐 볼 수 있게 뭐라고 말할까요?",
@@ -445,7 +460,12 @@ const films = [
     "observation": "사람을 평가하는 표현을 영상의 구체적인 부분에 대한 제안으로 바꾸었는지 살펴봐요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-4f2c48ef-b3f9-4422-9feb-011a17ff2afb"
+      }
+    ]
   },
   {
     "id": "zootopia",
@@ -484,7 +504,7 @@ const films = [
     "id": "mitchells",
     "title": "미첼 가족과 기계 전쟁",
     "original": "The Mitchells vs. the Machines",
-    "url": "https://www.netflix.com/kr/title/81399614",
+    "url": "https://www.netflix.com/watch/81399614",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 6학년",
@@ -517,7 +537,7 @@ const films = [
     "id": "film-82714535",
     "title": "막걸리가 알려줄거야",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/82714535",
+    "url": "https://www.netflix.com/watch/82714535",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 5~6학년",
@@ -534,8 +554,8 @@ const films = [
     "description": "학원 일정으로 가득한 하루를 보내는 동춘은 우연히 주운 막걸리 병에서 이상한 신호를 발견한다. 신호를 따라가며 자신의 궁금증을 말하기 시작한다.",
     "education": "동춘이가 스스로 궁금해한 순간을 찾아요. 병에서 발견한 단서, 그 뜻에 대한 짐작, 아직 풀리지 않은 질문을 수첩에 적어요.",
     "meta": "넷플릭스 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 91,
+    "duration": "91분",
     "rating": "전체관람가",
     "goal": "동춘이가 알아차린 단서를 찾고, 내 짐작을 확인하는 데 필요한 질문을 쓸 수 있어요.",
     "before": "동춘이가 병에서 이상한 신호를 알아차려요. 무엇부터 살펴볼까요?",
@@ -545,7 +565,12 @@ const films = [
     "observation": "화면에 나온 단서와 학생이 추측한 뜻을 구분하고, 관련된 질문을 적었는지 살펴봐요.",
     "note": "동춘이가 스스로 궁금해하는 일과 선택에 초점을 두고 보여 주세요.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20234708"
+      }
+    ]
   },
   {
     "id": "film-XHCDlaTXaZM",
@@ -653,7 +678,7 @@ const films = [
     "id": "film-60027106",
     "title": "마녀 배달부 키키",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/60027106",
+    "url": "https://www.netflix.com/watch/60027106",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 5~6학년",
@@ -670,8 +695,8 @@ const films = [
     "description": "독립 수련에 나선 키키는 낯선 항구 마을에서 자신이 좋아하는 비행을 배달 일에 사용한다.",
     "education": "키키가 잘하는 일과 배달을 맡은 사람이 지킬 약속을 담아 가게 전단을 그려요.",
     "meta": "넷플릭스 · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 102,
+    "duration": "102분",
     "rating": "전체관람가",
     "goal": "하늘을 나는 키키의 솜씨와 손님을 위한 약속을 배달 전단에 담을 수 있어요.",
     "before": "키키가 배달 전단을 붙인다고 상상해요. 손님에게 어떤 약속을 할까요?",
@@ -681,7 +706,12 @@ const films = [
     "observation": "키키가 맡을 수 있는 일과 배달을 맡은 책임이 전단에 드러나는지 살펴봐요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Kiki's_Delivery_Service"
+      }
+    ]
   },
   {
     "id": "film-ab7c4e29-04f1-46dd-931a-d43be1ce0f8c",
@@ -786,7 +816,7 @@ const films = [
     "id": "film-81107362",
     "title": "구조견 루비",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81107362",
+    "url": "https://www.netflix.com/watch/81107362",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 5~6학년",
@@ -803,8 +833,8 @@ const films = [
     "description": "구조견 부대에 들어가고 싶은 경찰관은 보호소의 루비와 팀을 이룬다. 둘은 서로 다른 어려움을 함께 훈련하며 넘어선다.",
     "education": "루비와 일하는 대원에게 필요한 구조 기술과 돌봄을 찾아요. 새 대원에게 던질 면접 질문을 써요.",
     "meta": "넷플릭스 · 실화 기반 장편 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 90,
+    "duration": "90분",
     "rating": "전체관람가",
     "goal": "구조견 대원의 기술과 돌봄 책임을 찾아, 새 대원에게 묻고 싶은 질문을 쓸 수 있어요.",
     "before": "루비와 함께 일할 새 대원에게 어떤 질문을 하고 싶나요?",
@@ -814,13 +844,18 @@ const films = [
     "observation": "질문이 구조 기술이나 돌봄 책임을 보여 주는 구체적인 행동을 묻는지 살펴봐요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Rescued_by_Ruby"
+      }
+    ]
   },
   {
     "id": "film-81193166",
     "title": "못 말리는 어린양 숀: 크리스마스 대모험",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81193166",
+    "url": "https://www.netflix.com/watch/81193166",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 1학년",
@@ -886,7 +921,7 @@ const films = [
     "id": "klaus",
     "title": "클라우스",
     "original": "Klaus",
-    "url": "https://www.netflix.com/kr/title/80183187",
+    "url": "https://www.netflix.com/watch/80183187",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 3학년",
@@ -919,7 +954,7 @@ const films = [
     "id": "film-81309564",
     "title": "그해 크리스마스에는",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81309564",
+    "url": "https://www.netflix.com/watch/81309564",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 4학년",
@@ -985,7 +1020,7 @@ const films = [
     "id": "film-81985167",
     "title": "사랑의 하츄핑",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81985167",
+    "url": "https://www.netflix.com/watch/81985167",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 1~2학년",
@@ -1002,8 +1037,8 @@ const films = [
     "description": "로미는 자신과 마음이 통할 것이라 믿는 하츄핑을 만나고자 모험을 떠난다.",
     "education": "로미가 다가갈 때의 표정이나 손짓을 살펴보고, 인사를 건넨 뒤 상대의 대답을 기다리는 모습을 만화로 그려요.",
     "meta": "넷플릭스 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 86,
+    "duration": "86분",
     "rating": "전체관람가",
     "goal": "로미의 표정과 손짓을 보고, 인사를 건네고 대답을 기다리는 모습을 그릴 수 있어요.",
     "before": "로미가 처음 만난 하츄핑에게 무슨 말을 할까요?",
@@ -1013,7 +1048,12 @@ const films = [
     "observation": "첫인사 뒤에 하츄핑의 반응을 기다리는 모습이 있는지 살펴봐요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20249733"
+      }
+    ]
   },
   {
     "id": "luca",
@@ -1068,8 +1108,8 @@ const films = [
     "description": "장난감 우디는 새로 온 버즈를 경쟁자로 여기다가 집으로 돌아가야 할 때 서로의 도움이 필요해진다.",
     "education": "우디와 버즈가 같은 어려움을 풀기 위해 각각 한 일을 찾아 그림과 화살표로 나타내요.",
     "meta": "디즈니+ · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 89,
+    "duration": "89분",
     "rating": "전체관람가",
     "goal": "우디와 버즈가 어려움을 만났을 때 각각 한 일을 그림으로 이을 수 있어요.",
     "before": "장난감 둘이 멀리 떨어진 집으로 돌아가려 해요. 어떤 어려움이 있을지 하나 그려요.",
@@ -1079,7 +1119,12 @@ const films = [
     "observation": "두 장난감이 각자 한 일이 같은 어려움을 해결하는 데 어떻게 이어지는지 살펴봐요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-f6174ebf-cb92-453c-a52b-62bb3576e402"
+      }
+    ]
   },
   {
     "id": "film-f820c0a3-e646-4b75-8dd1-87f6d776c32b",
@@ -1102,8 +1147,8 @@ const films = [
     "description": "오랫동안 품은 꿈을 이루려는 칼은 집을 띄워 모험을 떠난다. 예기치 않게 동행한 러셀과 서로를 알아 가게 된다.",
     "education": "칼이 러셀의 사정을 알기 전과 뒤에 한 일을 비교해요. 러셀에게 필요했던 도움을 생각해요.",
     "meta": "디즈니+ · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 97,
+    "duration": "97분",
     "rating": "전체관람가",
     "goal": "러셀을 대하는 칼의 처음과 마지막 행동을 비교하고, 배지에 담을 말을 쓸 수 있어요.",
     "before": "친구에게 어떤 일이 있었는지 알면 건네는 말도 달라질까요?",
@@ -1113,7 +1158,12 @@ const films = [
     "observation": "배지에 쓴 한마디가 두 인물의 달라진 관계와 어울리는지 살펴봐요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-f820c0a3-e646-4b75-8dd1-87f6d776c32b"
+      }
+    ]
   },
   {
     "id": "walle",
@@ -1169,8 +1219,8 @@ const films = [
     "description": "산호초에 사는 니모가 다이버에게 잡혀가자 아빠 말린은 도리와 함께 바다를 건너 찾아 나선다.",
     "education": "니모를 가운데 그려요. 한쪽에는 숨을 곳을, 다른 쪽에는 헤엄칠 곳을 그려요. 니모가 갈 길을 선으로 이어요.",
     "meta": "디즈니+ · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 104,
+    "duration": "104분",
     "rating": "전체관람가",
     "goal": "니모가 숨는 곳과 헤엄치는 곳을 찾아 그림으로 이어요.",
     "before": "니모가 몸을 숨기려면 어디로 갈까요?",
@@ -1180,7 +1230,12 @@ const films = [
     "observation": "두 곳을 어떻게 다르게 그렸는지 살펴요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-37b62808-2368-4688-9410-2dcf7461e258"
+      }
+    ]
   },
   {
     "id": "film-1898d521-c10f-46ca-b253-432a9eb5416f",
@@ -1203,8 +1258,8 @@ const films = [
     "description": "오래전 헤어진 가족을 떠올린 도리는 친구들과 찾아 나선다. 여정에서 바다와 해양 생물 센터의 여러 동물을 만난다.",
     "education": "글에서 물고기와 문어가 움직일 때 쓰는 몸의 부분에 밑줄을 그어요. 도리와 행크를 그리고, 그 부분 옆에 어떻게 움직이는지 적어요.",
     "meta": "디즈니+ · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 97,
+    "duration": "97분",
     "rating": "전체관람가",
     "goal": "물고기와 문어가 몸의 어느 부분을 써서 움직이는지 설명해요.",
     "before": "도리의 지느러미와 행크의 팔은 움직일 때 어떻게 쓰일까요?",
@@ -1214,7 +1269,12 @@ const films = [
     "observation": "어느 부분을 써서 어떻게 움직이는지 연결했는지 살펴요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-1898d521-c10f-46ca-b253-432a9eb5416f"
+      }
+    ]
   },
   {
     "id": "film-c255a738-ee7f-4569-ba89-acacb6e5cefb",
@@ -1237,8 +1297,8 @@ const films = [
     "description": "일개미 플릭은 마을을 지키기 위해 도움을 받을 곤충을 찾아 나서고, 서로 다른 능력을 가진 친구들을 데려온다.",
     "education": "글을 보고 세 동물의 다리 수를 적어요. 다리 수가 같은 동물의 이름에 동그라미를 치고, 한 무리로 묶은 까닭을 써요.",
     "meta": "디즈니+ · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 100,
+    "duration": "100분",
     "rating": "전체관람가",
     "goal": "다리 수를 기준으로 개미, 무당벌레, 거미를 나눠요.",
     "before": "플릭이 개미와 다리 수가 같은 친구를 찾으려면 어떻게 할까요?",
@@ -1248,13 +1308,18 @@ const films = [
     "observation": "개미와 무당벌레를 같은 무리로 묶은 까닭에 다리 수를 썼나요?",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-c255a738-ee7f-4569-ba89-acacb6e5cefb"
+      }
+    ]
   },
   {
     "id": "film-81012822",
     "title": "바다 탐험대 옥토넛: 대산호초 보호작전",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81012822",
+    "url": "https://www.netflix.com/watch/81012822",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 1~2학년",
@@ -1271,8 +1336,8 @@ const films = [
     "description": "옥토넛은 산호초에 새로운 집을 찾으려는 친구와 함께 산호초 생물에 닥친 문제를 해결하려고 한다.",
     "education": "옥토넛이 만난 바다 친구가 산호 사이에 있는 모습을 크게 그려요. 친구의 이름과 산호를 지켜 달라는 말을 적어 표지를 완성해요.",
     "meta": "넷플릭스 · 애니메이션 특별편 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 47,
+    "duration": "47분",
     "rating": "전체관람가",
     "goal": "산호초가 바다 동물의 집이 되는 모습을 그리고, 아끼는 방법을 알려요.",
     "before": "바다 동물이 새로 살 집에는 무엇이 있어야 할까요?",
@@ -1282,13 +1347,18 @@ const films = [
     "observation": "표지만 봐도 누구의 집을 어떻게 지키면 될지 알 수 있나요?",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.justwatch.com/uk/movie/octonauts-and-the-great-barrier-reef"
+      }
+    ]
   },
   {
     "id": "film-70272280",
     "title": "마당을 나온 암탉",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/70272280",
+    "url": "https://www.netflix.com/watch/70272280",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 3~4학년",
@@ -1305,8 +1375,8 @@ const films = [
     "description": "양계장을 나온 암탉 잎싹은 오리 초록이를 돌보며 살아간다. 둘은 물가와 들에서 서로 다른 위험을 만난다.",
     "education": "초록이가 살던 물가를 떠올려요. 물이나 땅, 그곳에서 본 생물을 그려요. 초록이와 이어지는 곳까지 선을 긋고, 거기서 무엇을 하는지 적어요.",
     "meta": "넷플릭스 · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 93,
+    "duration": "93분",
     "rating": "전체관람가",
     "goal": "물가에 있는 생물과 물이나 땅이 어떻게 이어지는지 그림으로 보여 줘요.",
     "before": "초록이가 물가에 남긴 발자국을 따라가면 무엇을 볼까요?",
@@ -1316,13 +1386,18 @@ const films = [
     "observation": "초록이가 물이나 땅을 쓰는 모습이 그림과 글에 함께 담겼는지 살펴요.",
     "note": "포식과 죽음 장면은 사전 확인",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Leafie,_A_Hen_into_the_Wild"
+      }
+    ]
   },
   {
     "id": "film-70035036",
     "title": "폼포코 너구리 대작전",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/70035036",
+    "url": "https://www.netflix.com/watch/70035036",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 5~6학년",
@@ -1339,8 +1414,8 @@ const films = [
     "description": "일본 도쿄 외곽에서 신도시 개발로 숲이 줄자 너구리들은 자신들이 살던 자리를 지키려고 여러 방법을 시도한다.",
     "education": "첫 칸에 상상 마을을 그려요. 집터 한 곳과 숲 두 곳을 표시하고, 두 숲 사이에 너구리가 다닐 길을 그려요. 그 길을 고른 까닭을 써요.",
     "meta": "넷플릭스 · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 119,
+    "duration": "119분",
     "rating": "전체관람가",
     "goal": "사람이 살 집과 너구리가 다닐 길을 함께 담은 마을 지도를 그려요.",
     "before": "새집을 지어도 너구리가 두 숲 사이를 오갈 수 있을까요?",
@@ -1350,13 +1425,18 @@ const films = [
     "observation": "지도에서 너구리 길을 따라가면 두 숲이 이어지나요?",
     "note": "일부 민속적 신체 묘사는 사전 확인",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Pom_Poko"
+      }
+    ]
   },
   {
     "id": "film-81159137",
     "title": "멸종은 싫어!",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81159137",
+    "url": "https://www.netflix.com/watch/81159137",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 3~4학년",
@@ -1373,8 +1453,8 @@ const films = [
     "description": "시간여행을 한 가상의 플러멜 두 마리는 자기 종이 미래에 사라졌다는 사실을 알고 다시 방법을 찾으려 한다.",
     "education": "도도에게 일어난 일로 미래에 보낼 뉴스 제목을 지어요. 글에서 찾은 까닭 하나를 적고, 지금 섬에 사는 새를 위해 사람이 할 일을 한 줄로 제안해요.",
     "meta": "넷플릭스 · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 84,
+    "duration": "84분",
     "rating": "전체관람가",
     "goal": "도도가 사라진 까닭을 읽고 지금 섬에 사는 새를 지킬 방법을 뉴스로 써요.",
     "before": "플러멜이 미래에서 알아낸 일을 뉴스로 전한다면 어떤 제목을 붙일까요?",
@@ -1384,13 +1464,18 @@ const films = [
     "observation": "내 제안이 도도에게 일어났던 일과 이어지나요?",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Extinct_(2021_film)"
+      }
+    ]
   },
   {
     "id": "film-81018682",
     "title": "씨 비스트",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81018682",
+    "url": "https://www.netflix.com/watch/81018682",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 5~6학년",
@@ -1407,8 +1492,8 @@ const films = [
     "description": "바다 괴물을 사냥하는 배에 탄 소녀 메이지는 모험 중에 그동안 배워 온 이야기와 실제 생물의 모습이 다를 수 있음을 알아차린다.",
     "education": "사냥꾼의 소문을 한 줄로 적고, 메이지가 본 행동과 견주어 봐요. 메이지가 마을 게시판에 붙일 글을 써요. 본 사실 하나와 바라는 변화 하나를 담아요.",
     "meta": "넷플릭스 · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 119,
+    "duration": "119분",
     "rating": "전체관람가",
     "goal": "메이지가 본 행동으로 소문을 살펴보고, 바다 동물과 함께 살 방법을 생각해요.",
     "before": "바다 괴물 소문을 들었다면 직접 본 메이지에게 무엇을 물어볼까요?",
@@ -1418,13 +1503,18 @@ const films = [
     "observation": "메이지가 본 일에 기대어 마을에 어떤 변화를 제안했는지 살펴요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.netflix.com/tudum/the-sea-beast"
+      }
+    ]
   },
   {
     "id": "film-81223025",
     "title": "치킨 런: 너겟의 탄생",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81223025",
+    "url": "https://www.netflix.com/watch/81223025",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 5~6학년",
@@ -1441,8 +1531,8 @@ const films = [
     "description": "평화로운 곳에 자리 잡은 닭들은 새로운 위협을 발견하고 위험에 처한 동족을 구하려 한다.",
     "education": "섬과 공장에서 닭이 움직이는 모습을 하나씩 적어요. 글에 나온 행동을 하나 골라 닭이 그 행동을 할 수 있는 쉼터를 그려요.",
     "meta": "넷플릭스 · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 102,
+    "duration": "102분",
     "rating": "전체관람가",
     "goal": "닭이 살기 좋은 공간에서 할 수 있는 행동을 설명해요.",
     "before": "닭이 고른 집에서는 어떤 행동을 할 수 있을까요?",
@@ -1452,7 +1542,12 @@ const films = [
     "observation": "그림 속 닭이 어느 곳에서 어떤 행동을 할 수 있는지 보이나요?",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.netflix.com/tudum/chicken-run-dawn-of-the-nugget"
+      }
+    ]
   },
   {
     "id": "film-b97f20aa-510f-4d98-a538-2ae4242d688b",
@@ -1475,8 +1570,8 @@ const films = [
     "description": "블루와 쥬엘 가족은 아마존에서 다른 마코앵무새를 만난다. 숲을 둘러싼 위협이 새들의 생활을 흔든다.",
     "education": "아마존의 새가 나무를 어떻게 쓰는지 봐요. 나무가 줄면 새와 다른 생물에게 어떤 일이 생길지 생각해요.",
     "meta": "디즈니+ · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 109,
+    "duration": "109분",
     "rating": "전체관람가",
     "goal": "숲이 줄면 새의 먹이나 둥지, 사는 모습이 어떻게 바뀌는지 이어요.",
     "before": "아마존 숲에서 나무가 줄면 그곳의 새들에게 어떤 일이 생길까요?",
@@ -1486,7 +1581,12 @@ const films = [
     "observation": "숲이 줄어든 뒤 새의 생활이 어떻게 달라질지 화살표로 연결했는지 살펴요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-b97f20aa-510f-4d98-a538-2ae4242d688b"
+      }
+    ]
   },
   {
     "id": "film-30c7bfa8-63f8-4bfe-b257-e64fa816c8da",
@@ -1509,8 +1609,8 @@ const films = [
     "description": "탐험가 가족은 사회가 의지하는 작물에 문제가 생기자 낯선 지하 세계로 들어가 에너지원과 생태계의 관계를 발견한다.",
     "education": "화면이 필요했던 시간과 빈 교실에서 켜져 있던 시간을 따로 적어요. 다음에 화면을 쓰는 사람에게 전기를 아낄 방법을 한 문장으로 남겨요.",
     "meta": "디즈니+ · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 107,
+    "duration": "107분",
     "rating": "전체관람가",
     "goal": "상상 속 교실 이야기를 읽고 전기를 아낄 수 있는 때와 방법을 설명해요.",
     "before": "우리 교실에서 전기를 꼭 써야 할 때는 언제일까요?",
@@ -1520,13 +1620,18 @@ const films = [
     "observation": "수업에 필요한 30분을 지키면서 전기를 아끼는 방법을 썼나요?",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-30c7bfa8-63f8-4bfe-b257-e64fa816c8da"
+      }
+    ]
   },
   {
     "id": "film-81012130",
     "title": "바다 탐험대 옥토넛: 불의 고리 대폭발",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81012130",
+    "url": "https://www.netflix.com/watch/81012130",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 3~4학년",
@@ -1543,8 +1648,8 @@ const films = [
     "description": "화산 활동과 지진이 이어지면서 바다 생물이 위험해지자 옥토넛은 현장으로 가 생물들을 돕는다.",
     "education": "땅 위에 있는 화산을 상상해요. 세 칸에 분출 전, 분출할 때, 분출 뒤를 그려요. 용암이 흐르는 쪽과 화산재가 떨어지는 곳에 이름을 적어요.",
     "meta": "넷플릭스 · 애니메이션 특별편 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 71,
+    "duration": "71분",
     "rating": "전체관람가",
     "goal": "화산에서 나온 용암과 화산재가 어디로 가는지 세 장의 그림으로 보여 줘요.",
     "before": "화산이 뿜어낸 것은 어디로 가고 어디에 쌓일까요?",
@@ -1554,7 +1659,12 @@ const films = [
     "observation": "그림에서 용암이 흐르는 곳과 화산재가 내려앉는 곳을 구별했는지 살펴요.",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.bbfc.co.uk/release/octonauts-the-ring-of-fire-q29sbgvjdglvbjpwwc01mzawmjy"
+      }
+    ]
   },
   {
     "id": "film-9d43141c-cba4-4562-bba4-30407312014f",
@@ -1594,7 +1704,7 @@ const films = [
     "id": "film-70106454",
     "title": "벼랑 위의 포뇨",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/70106454",
+    "url": "https://www.netflix.com/watch/70106454",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 1~2학년",
@@ -1611,8 +1721,8 @@ const films = [
     "description": "물고기 포뇨와 소스케가 가까워지는 동안 바다가 크게 요동하고 마을이 물에 잠긴다.",
     "education": "소스케가 보내는 그림 편지를 만들어요. 물에 잠겨 달라진 곳을 크게 그리고, 그곳이 전에는 어땠는지 한마디 적어요. 포뇨에게 전할 말도 남겨요.",
     "meta": "넷플릭스 · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 101,
+    "duration": "101분",
     "rating": "전체관람가",
     "goal": "큰 파도가 지나간 뒤 달라진 마을의 모습을 그림 편지로 전해요.",
     "before": "큰 파도 뒤 물에 잠긴 마을의 길은 어떻게 보일까요?",
@@ -1622,13 +1732,18 @@ const films = [
     "observation": "그림과 글에서 물이 차기 전과 뒤의 모습이 보이나요?",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Ponyo"
+      }
+    ]
   },
   {
     "id": "film-82781288",
     "title": "2018",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/82781288",
+    "url": "https://www.netflix.com/watch/82781288",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 5~6학년",
@@ -1645,8 +1760,8 @@ const films = [
     "description": "케랄라에서 큰 홍수를 겪은 주민들이 서로를 돕고 구조에 나서는 실화 기반 극영화다.",
     "education": "주민이나 구조대가 힘을 합친 장면을 세 칸으로 그려요. 누가 어떤 어려움을 겪었고, 다른 사람이 무엇을 했으며, 그 뒤 무엇이 달라졌는지 짧은 설명을 붙여요.",
     "meta": "넷플릭스 · 실화 기반 장편 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 148,
+    "duration": "148분",
     "rating": "전체관람가",
     "goal": "홍수 때 주민과 구조대가 힘을 합친 과정을 세 장면으로 나타내요.",
     "before": "동네 길이 물에 잠기면 누구에게 어떤 도움을 청할 수 있을까요?",
@@ -1656,13 +1771,18 @@ const films = [
     "observation": "각 칸을 따라가면 누구의 행동이 어떤 도움을 주었는지 알 수 있나요?",
     "note": "홍수와 조난 장면이 있어요. 영화 속 인물들이 도움을 주고받은 장면을 중심으로 다뤄요.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/2018_(film)"
+      }
+    ]
   },
   {
     "id": "film-70038134",
     "title": "아이스 에이지 2",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/70038134",
+    "url": "https://www.netflix.com/watch/70038134",
     "platform": "netflix",
     "route": "넷플릭스에서 보기",
     "gradeLabel": "초등 3~4학년",
@@ -1679,8 +1799,8 @@ const films = [
     "description": "빙하가 녹아 물이 차오를 위험이 생기자 동물 무리는 살던 골짜기를 떠나 이동할 방법을 찾는다.",
     "education": "글에서 두 컵의 처음과 나중 물 높이를 찾아 화살표 양쪽에 써요. 골짜기에 물이 더 흘러들면 동물이 쉬던 땅이 어떻게 될지 그림이나 글로 나타내요.",
     "meta": "넷플릭스 · 장편 애니메이션 · 전체",
-    "minutes": null,
-    "duration": "",
+    "minutes": 90,
+    "duration": "90분",
     "rating": "전체관람가",
     "goal": "물에 뜬 얼음과 땅 위 얼음이 녹을 때 물 높이가 어떻게 달라지는지 비교해요.",
     "before": "물에 뜬 얼음과 땅 위 얼음이 녹으면 물 높이가 똑같이 바뀔까요?",
@@ -1690,7 +1810,12 @@ const films = [
     "observation": "받침에서 녹은 물이 어디로 갔는지 생각하며 두 컵의 수치를 적었나요?",
     "note": "",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Ice_Age:_The_Meltdown"
+      }
+    ]
   },
   {
     "id": "cinema-001",
@@ -1838,43 +1963,6 @@ const films = [
     "extraLinks": []
   },
   {
-    "id": "cinema-005",
-    "title": "양파의 왕따 일기",
-    "original": "",
-    "url": "https://www.youtube.com/watch?v=W6qeju6D_KU",
-    "platform": "youtube",
-    "source": "EBS",
-    "route": "EBS 키즈 하편",
-    "gradeLabel": "초등 4~6학년",
-    "grades": [
-      "4",
-      "5",
-      "6"
-    ],
-    "code": "4도02-02",
-    "codes": [
-      "4도02-02"
-    ],
-    "group": 0,
-    "topic": "따돌림에 맞서는 곁의 친구",
-    "description": "친구 무리 안에서 누군가를 따돌리는 일이 생기자 아이들은 누구 곁에 설지 선택해야 한다.",
-    "education": "그 장면 곁에 있는 친구가 되어 혼자인 아이에게 건넬 말과 도움을 줄 어른에게 상황을 알릴 말을 써요.",
-    "meta": "유튜브 · EBS · EBS 키즈 하편",
-    "minutes": 30.616666666666667,
-    "duration": "30분 37초",
-    "durationBand": "",
-    "rating": "",
-    "goal": "혼자 남은 친구를 돕고 어른에게 도움을 청하는 말을 익혀요.",
-    "before": "무리 전체에 말을 꺼내기 어려울 때 한 사람에게 먼저 할 수 있는 일은 무엇일까요?",
-    "during": "하편에서 무리의 요구가 누군가를 외롭게 하는 순간을 찾아요.",
-    "after": "그 장면 곁에 있는 친구가 되어 혼자인 아이에게 건넬 말과 도움을 줄 어른에게 상황을 알릴 말을 써요.",
-    "scene": "하편에서 무리의 요구가 누군가를 외롭게 하는 순간을 찾아요.",
-    "observation": "어른이 상황을 이해할 수 있도록 본 행동을 담았나요?",
-    "note": "링크는 하편이에요. 무리의 요구로 아이 하나가 혼자 남는 순간을 골라요. 등장인물의 입장에서 친구와 어른에게 건넬 말을 써요.",
-    "example": "",
-    "extraLinks": []
-  },
-  {
     "id": "cinema-006",
     "title": "거울공주",
     "original": "",
@@ -1907,42 +1995,6 @@ const films = [
     "scene": "편지 사건 앞뒤에서 한 인물이 친구를 대하는 모습을 하나씩 찾아요.",
     "observation": "소개를 읽으면 친구가 무슨 일을 했는지 떠오르나요?",
     "note": "편지 사건 전후에 친구를 보는 눈이 어떻게 달라졌는지 살핀다. 겉모습을 말하는 문장을 친구가 실제로 한 행동을 담은 문장으로 고친다.",
-    "example": "",
-    "extraLinks": []
-  },
-  {
-    "id": "cinema-007",
-    "title": "봉구야 말해줘 3 · ‘스마트폰은 이제 그만’",
-    "original": "",
-    "url": "https://www.youtube.com/watch?v=j6LryK4qkKU",
-    "platform": "youtube",
-    "source": "EBS",
-    "route": "EBS놀이터 모음 영상",
-    "gradeLabel": "초등 1~2학년",
-    "grades": [
-      "1",
-      "2"
-    ],
-    "code": "2바01-01",
-    "codes": [
-      "2바01-01"
-    ],
-    "group": 7,
-    "topic": "놀이 시간 조절",
-    "description": "스마트폰 놀이를 그만할 시간이 되자 어떻게 놀이를 마칠지가 이야깃거리가 된다.",
-    "education": "멈출 때 내가 할 말을 쓰고 화면을 끈 다음 하고 싶은 놀이를 그려요.",
-    "meta": "유튜브 · EBS · EBS놀이터 모음 영상",
-    "minutes": 35.7,
-    "duration": "35분 42초",
-    "durationBand": "",
-    "rating": "",
-    "goal": "놀이를 멈출 때를 스스로 정하고 다음 놀이를 골라요.",
-    "before": "재미있는 놀이를 끝낼 때 어떤 말이 들리면 멈추기 쉬울까요?",
-    "during": "스마트폰을 그만하자는 말이 나오는 때의 얼굴을 하나 골라 그려요.",
-    "after": "멈출 때 내가 할 말을 쓰고 화면을 끈 다음 하고 싶은 놀이를 그려요.",
-    "scene": "스마트폰을 그만하자는 말이 나오는 때의 얼굴을 하나 골라 그려요.",
-    "observation": "그림을 보며 내가 할 다음 행동을 말할 수 있나요?",
-    "note": "링크는 세 꼭지 합계 약 25분이에요. 해당 꼭지를 보고 놀이를 멈출 말과 다음 놀이를 각자 그림표에 담아요.",
     "example": "",
     "extraLinks": []
   },
@@ -2023,7 +2075,7 @@ const films = [
     "id": "cinema-011",
     "title": "스텝스",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81212809",
+    "url": "https://www.netflix.com/watch/81212809",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -2041,8 +2093,8 @@ const films = [
     "description": "신데렐라 이야기 속 의붓자매에게도 자신의 이야기를 들려줄 차례가 온다.",
     "education": "의붓자매 한 명을 골라요. 그 인물이 본 일, 한 행동, 그때의 속마음, 관객에게 건네는 말로 네 컷을 채워요. 속마음과 마지막 말은 내가 상상해요.",
     "meta": "넷플릭스 · 넷플릭스 · 넷플릭스 한국",
-    "minutes": null,
-    "duration": "",
+    "minutes": 107,
+    "duration": "107분",
     "durationBand": "long",
     "rating": "",
     "goal": "이야기를 들려주는 사람이 달라지면 인물이 어떻게 보이는지 살펴요.",
@@ -2057,6 +2109,10 @@ const films = [
       {
         "label": "공개일 발표",
         "url": "https://about.netflix.com/en/news/netflix-previews-its-animation-slate-for-2026-and-beyond"
+      },
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.netflix.com/tudum/steps"
       }
     ]
   },
@@ -2064,7 +2120,7 @@ const films = [
     "id": "cinema-012",
     "title": "고트: 더 레전드",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/82710848",
+    "url": "https://www.netflix.com/watch/82710848",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -2084,8 +2140,8 @@ const films = [
     "description": "작은 체구의 선수가 큰 선수들과 함께 뛰며 팀에서 자기 몫을 찾아간다.",
     "education": "그 순간을 해설하듯 한 줄로 쓰고, 내가 팀에서 해 보고 싶은 역할과 그 역할을 연습할 방법을 적어요.",
     "meta": "넷플릭스 · 넷플릭스 · 넷플릭스 한국",
-    "minutes": null,
-    "duration": "",
+    "minutes": 100,
+    "duration": "100분",
     "durationBand": "long",
     "rating": "",
     "goal": "점수를 내는 일 말고도 팀을 돕는 행동을 찾아요.",
@@ -2096,13 +2152,18 @@ const films = [
     "observation": "내 해설에 선수의 구체적인 움직임이 담겼나요?",
     "note": "2026년 스포츠 영화. 작은 체구의 선수가 팀에 기여하는 행동을 찾아 ‘득점 말고도 팀을 도운 순간’으로 경기 해설 한 줄을 쓴다. 체육·진로 연계.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Goat_(2026_film)"
+      }
+    ]
   },
   {
     "id": "cinema-013",
     "title": "인 유어 드림",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/80992977",
+    "url": "https://www.netflix.com/watch/80992977",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -2121,8 +2182,8 @@ const films = [
     "description": "남매는 각자 바라는 것을 품고 함께 꿈속으로 길을 떠난다.",
     "education": "남매의 꿈길 끝에 새 갈림길을 그려요. 두 사람이 어느 길을 고르고 싶어 하는지 쓰고, 둘의 바람을 담아 다음 장면을 상상해요.",
     "meta": "넷플릭스 · 넷플릭스 · 넷플릭스 한국",
-    "minutes": null,
-    "duration": "",
+    "minutes": 91,
+    "duration": "91분",
     "durationBand": "long",
     "rating": "전체관람가",
     "goal": "같은 길을 걷는 남매가 서로 다른 것을 바랄 수 있음을 알아봐요.",
@@ -2133,16 +2194,21 @@ const films = [
     "observation": "내가 이어 쓴 장면에서 남매의 서로 다른 바람을 찾을 수 있나요?",
     "note": "2025년, 전체관람가. 남매가 품은 바람을 단서로 다음 장면을 상상해요. 가족 이야기는 등장인물의 입장에서 답할 수 있게 해요.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.netflix.com/tudum/in-your-dreams"
+      }
+    ]
   },
   {
     "id": "cinema-014",
     "title": "동물 탐정단",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81014532",
+    "url": "https://www.netflix.com/watch/81349504",
     "platform": "netflix",
     "source": "넷플릭스",
-    "route": "넷플릭스에서 보기",
+    "route": "넷플릭스에서 1화 보기",
     "gradeLabel": "초등 1~3학년",
     "grades": [
       "1",
@@ -2391,42 +2457,6 @@ const films = [
     "extraLinks": []
   },
   {
-    "id": "cinema-021",
-    "title": "세상에서 가장 친한 친구",
-    "original": "",
-    "url": "https://www.youtube.com/watch?v=W5v-z572Byg",
-    "platform": "youtube",
-    "source": "EBS",
-    "route": "원작동화 영상",
-    "gradeLabel": "초등 3~4학년",
-    "grades": [
-      "3",
-      "4"
-    ],
-    "code": "4도02-02",
-    "codes": [
-      "4도02-02"
-    ],
-    "group": 0,
-    "topic": "우정에 거는 기대",
-    "description": "유명이와 무명이는 친한 친구 사이에서 무엇을 기대하는지 서로의 말과 행동으로 보여 준다.",
-    "education": "유명이와 무명이의 사전을 한 칸씩 맡아 써요. 두 사람의 말투로 각각 “친구란…” 뒤를 채우고, 두 풀이가 어떻게 같거나 다른지 적어요.",
-    "meta": "유튜브 · EBS · 원작동화 영상",
-    "minutes": 56.666666666666664,
-    "duration": "56분 40초",
-    "durationBand": "",
-    "rating": "",
-    "goal": "친구를 아끼는 마음이 어떤 행동에 담기는지 찾아요.",
-    "before": "친한 친구라서 더 기대하게 되는 일은 무엇인가요?",
-    "during": "유명이와 무명이가 친구에게 바라는 것이 드러난 말을 하나씩 찾아요.",
-    "after": "유명이와 무명이의 사전을 한 칸씩 맡아 써요. 두 사람의 말투로 각각 “친구란…” 뒤를 채우고, 두 풀이가 어떻게 같거나 다른지 적어요.",
-    "scene": "유명이와 무명이가 친구에게 바라는 것이 드러난 말을 하나씩 찾아요.",
-    "observation": "두 풀이에 각 인물의 말이나 행동이 묻어나나요?",
-    "note": "유명이와 무명이의 대사를 단서로, 각 인물이 쓸 법한 “친구”의 뜻을 나란히 적어요.",
-    "example": "",
-    "extraLinks": []
-  },
-  {
     "id": "cinema-022",
     "title": "마법의 빨간 립스틱",
     "original": "",
@@ -2463,190 +2493,6 @@ const films = [
     "extraLinks": []
   },
   {
-    "id": "cinema-023",
-    "title": "선생님 울지 마세요",
-    "original": "",
-    "url": "https://www.youtube.com/watch?v=NyxL5W_mW6I",
-    "platform": "youtube",
-    "source": "EBS",
-    "route": "원작동화 ①",
-    "gradeLabel": "초등 4~6학년",
-    "grades": [
-      "4",
-      "5",
-      "6"
-    ],
-    "code": "6국05-04",
-    "codes": [
-      "6국05-04"
-    ],
-    "group": 6,
-    "topic": "모르는 마음에 다가가기",
-    "description": "아이들은 선생님을 지켜보며 자신들이 아직 알지 못하는 이야기가 무엇인지 생각하게 된다.",
-    "education": "그 장면에 꽂을 책갈피를 상상해요. 아이들이 본 일 하나, 아직 모르는 점 하나를 적어요. 선생님이 편할 때 대답할 수 있게 질문을 한 줄 써요.",
-    "meta": "유튜브 · EBS · 원작동화 ①",
-    "minutes": 81.61666666666666,
-    "duration": "81분 37초",
-    "durationBand": "",
-    "rating": "",
-    "goal": "위로가 필요한 사람에게 어울리는 말을 골라요.",
-    "before": "마음이 쓰이는 사람에게 사정을 들을 때 어떤 말로 시작하면 좋을까요?",
-    "during": "1부에서 아이들이 직접 보고 들은 일 하나와 그 일만으로 알 수 없는 점을 찾아요.",
-    "after": "그 장면에 꽂을 책갈피를 상상해요. 아이들이 본 일 하나, 아직 모르는 점 하나를 적어요. 선생님이 편할 때 대답할 수 있게 질문을 한 줄 써요.",
-    "scene": "1부에서 아이들이 직접 보고 들은 일 하나와 그 일만으로 알 수 없는 점을 찾아요.",
-    "observation": "상대가 자기 이야기를 언제 할지 선택할 수 있나요?",
-    "note": "1부에서 아이들이 알고 있는 것과 아직 모르는 것을 나눈다. 여러 차시로 볼지 검토한다.",
-    "example": "",
-    "extraLinks": []
-  },
-  {
-    "id": "cinema-025",
-    "title": "가장 아름다웠던 여름",
-    "original": "",
-    "url": "https://www.youtube.com/watch?v=gfMw6hrR0Ow",
-    "platform": "youtube",
-    "source": "EBS",
-    "route": "원작동화 편집 영상",
-    "gradeLabel": "초등 4~6학년",
-    "grades": [
-      "4",
-      "5",
-      "6"
-    ],
-    "code": "4국05-04",
-    "codes": [
-      "4국05-04"
-    ],
-    "group": 6,
-    "topic": "감각으로 그리는 기억",
-    "description": "시골의 여름 풍경과 소리가 인물이 보낸 한때의 분위기를 담아낸다.",
-    "education": "첫 칸에 여름 풍경을 그리고, 영화에서 들은 소리를 그림 속에 글자로 넣어요. 엽서를 받을 사람에게 장면의 느낌이 전해지도록 한 문장을 써요.",
-    "meta": "유튜브 · EBS · 원작동화 편집 영상",
-    "minutes": 30.3,
-    "duration": "30분 18초",
-    "durationBand": "",
-    "rating": "",
-    "goal": "한 장면의 빛과 소리로 기억에 남는 순간을 표현해요.",
-    "before": "‘여름’이라는 말 없이 여름인 줄 알게 해 줄 소리는 무엇일까요?",
-    "during": "같은 장면에서 눈에 들어온 빛이나 색 하나와 귀에 남은 소리 하나를 모아요.",
-    "after": "첫 칸에 여름 풍경을 그리고, 영화에서 들은 소리를 그림 속에 글자로 넣어요. 엽서를 받을 사람에게 장면의 느낌이 전해지도록 한 문장을 써요.",
-    "scene": "같은 장면에서 눈에 들어온 빛이나 색 하나와 귀에 남은 소리 하나를 모아요.",
-    "observation": "내 글을 읽으면 장면의 소리와 풍경이 함께 떠오르나요?",
-    "note": "시골 여름의 소리와 풍경을 기록하고 장면의 분위기를 한 문장으로 바꾼다.",
-    "example": "",
-    "extraLinks": []
-  },
-  {
-    "id": "cinema-026",
-    "title": "네 편이 되어 줄게",
-    "original": "",
-    "url": "https://www.youtube.com/watch?v=qREsQ2GdVX4",
-    "platform": "youtube",
-    "source": "EBS",
-    "route": "원작동화 편집 영상",
-    "gradeLabel": "초등 4~6학년",
-    "grades": [
-      "4",
-      "5",
-      "6"
-    ],
-    "code": "4도02-03",
-    "codes": [
-      "4도02-03"
-    ],
-    "group": 0,
-    "topic": "곁을 내주는 위로",
-    "description": "진주 곁에 있는 사람들은 힘든 시간을 보내는 진주에게 어떻게 힘이 될지 고민한다.",
-    "education": "그 장면에 놓을 쪽지를 써요. 함께할 일 하나와 진주가 편한 때를 고를 수 있는 말을 담아요.",
-    "meta": "유튜브 · EBS · 원작동화 편집 영상",
-    "minutes": 36.55,
-    "duration": "36분 33초",
-    "durationBand": "",
-    "rating": "",
-    "goal": "친구의 편에 서고 싶을 때 무엇을 해 줄 수 있는지 생각해요.",
-    "before": "말하고 싶지 않은 날에도 반갑게 느껴질 도움은 어떤 모습일까요?",
-    "during": "진주 곁을 내주는 말이나 행동을 하나 고르고 진주의 반응을 살펴요.",
-    "after": "그 장면에 놓을 쪽지를 써요. 함께할 일 하나와 진주가 편한 때를 고를 수 있는 말을 담아요.",
-    "scene": "진주 곁을 내주는 말이나 행동을 하나 고르고 진주의 반응을 살펴요.",
-    "observation": "진주의 마음을 내 마음대로 정하지 않고 썼나요?",
-    "note": "도움이 필요한 진주에게 곁을 내주는 말과 행동을 찾아본다. 가족 상실 소재를 먼저 살핀다.",
-    "example": "",
-    "extraLinks": []
-  },
-  {
-    "id": "cinema-028",
-    "title": "잘못 뽑은 반장",
-    "original": "",
-    "url": "https://www.youtube.com/watch?v=lkewMdmt9yE",
-    "platform": "youtube",
-    "source": "EBS",
-    "route": "3편 모음·해당 꼭지 선택",
-    "gradeLabel": "초등 3~5학년",
-    "grades": [
-      "3",
-      "4",
-      "5"
-    ],
-    "code": "4도03-01",
-    "codes": [
-      "4도03-01"
-    ],
-    "group": 8,
-    "topic": "대표의 약속과 책임",
-    "description": "반장 선거를 치르고 나서 아이들은 뽑힌 반장이 실제로 어떻게 행동하는지 보게 된다.",
-    "education": "반장을 뽑을 때 던질 질문 하나와 나중에 약속을 확인할 기준 하나를 짝지어요.",
-    "meta": "유튜브 · EBS · 3편 모음·해당 꼭지 선택",
-    "minutes": 82.93333333333334,
-    "duration": "82분 56초",
-    "durationBand": "",
-    "rating": "",
-    "goal": "반장이 친구들의 목소리를 들을 방법을 찾아요.",
-    "before": "선거 때 들은 약속이 지켜졌는지 무엇을 보면 알 수 있을까요?",
-    "during": "선거 전에 아이들이 눈여겨본 점과 선거 뒤 반장이 실제로 한 일을 찾아요.",
-    "after": "반장을 뽑을 때 던질 질문 하나와 나중에 약속을 확인할 기준 하나를 짝지어요.",
-    "scene": "선거 전에 아이들이 눈여겨본 점과 선거 뒤 반장이 실제로 한 일을 찾아요.",
-    "observation": "내 기준을 쓰면 누구에게나 같은 방법으로 물을 수 있나요?",
-    "note": "선거 전에 인기가 있는 사람과 선거 후 약속을 지키는 사람을 어떻게 판단할지 정한다.",
-    "example": "",
-    "extraLinks": []
-  },
-  {
-    "id": "cinema-029",
-    "title": "아빠의 선생님",
-    "original": "",
-    "url": "https://www.youtube.com/watch?v=2wAd7g6iNH0",
-    "platform": "youtube",
-    "source": "EBS",
-    "route": "2편 모음",
-    "gradeLabel": "초등 3~4학년",
-    "grades": [
-      "3",
-      "4"
-    ],
-    "code": "4도02-03",
-    "codes": [
-      "4도02-03"
-    ],
-    "group": 4,
-    "topic": "서로에게 배우기",
-    "description": "아이와 아빠는 세대가 달라도 서로 배우고 가르치는 사이가 될 수 있음을 보여 준다.",
-    "education": "작품 속 두 사람에게 어울리는 수업을 하나씩 상상해요. 1교시와 2교시의 선생님을 바꾸고 어떤 도움을 주고받을지 써요.",
-    "meta": "유튜브 · EBS · 2편 모음",
-    "minutes": 77.95,
-    "duration": "77분 57초",
-    "durationBand": "",
-    "rating": "",
-    "goal": "서로 가르치고 배우는 사람의 모습을 찾아요.",
-    "before": "어른이 아이에게 처음 배우는 수업이라면 무슨 과목일까요?",
-    "during": "두 사람 가운데 누가 무엇을 배우는지 한 장면에서 살펴요.",
-    "after": "작품 속 두 사람에게 어울리는 수업을 하나씩 상상해요. 1교시와 2교시의 선생님을 바꾸고 어떤 도움을 주고받을지 써요.",
-    "scene": "두 사람 가운데 누가 무엇을 배우는지 한 장면에서 살펴요.",
-    "observation": "두 사람 모두 가르치고 배울 차례가 있나요?",
-    "note": "작품 속 아이와 아빠가 서로에게 가르쳐 줄 일을 상상해 두 교시짜리 시간표를 써요.",
-    "example": "",
-    "extraLinks": []
-  },
-  {
     "id": "cinema-030",
     "title": "엄마는 거짓말쟁이",
     "original": "",
@@ -2679,78 +2525,6 @@ const films = [
     "scene": "아이가 엄마의 말을 어떻게 받아들였는지 드러나는 장면을 하나 골라요.",
     "observation": "두 사람이 보는 차이가 제목에 드러나나요?",
     "note": "아이의 눈으로 붙인 제목을 다른 인물의 시점에서 다시 짓는다.",
-    "example": "",
-    "extraLinks": []
-  },
-  {
-    "id": "cinema-033",
-    "title": "꾸러기 천사들 · 채린아, 우리 같이 놀자!",
-    "original": "",
-    "url": "https://www.youtube.com/watch?v=WYdAoTBJQCo",
-    "platform": "youtube",
-    "source": "EBS",
-    "route": "EBS놀이터 우정 편집 영상",
-    "gradeLabel": "초등 1~2학년",
-    "grades": [
-      "1",
-      "2"
-    ],
-    "code": "2바01-03",
-    "codes": [
-      "2바01-03"
-    ],
-    "group": 0,
-    "topic": "놀이에 초대하기",
-    "description": "채린이와 친구들이 함께 노는 모습을 담은 이야기예요.",
-    "education": "놀고 싶은 친구가 고를 수 있게 두 가지 놀이 방법을 담은 초대장을 그려요.",
-    "meta": "유튜브 · EBS · EBS놀이터 우정 편집 영상",
-    "minutes": 51.31666666666667,
-    "duration": "51분 19초",
-    "durationBand": "",
-    "rating": "",
-    "goal": "채린이가 하고 싶은 놀이를 고를 수 있게 그림 초대장을 만들어요.",
-    "before": "혼자 놀이를 구경할 때 어떤 말을 들으면 반가울까요?",
-    "during": "채린이가 놀이에 관심을 보이는 순간, 얼굴과 몸은 어디를 향하나요?",
-    "after": "놀고 싶은 친구가 고를 수 있게 두 가지 놀이 방법을 담은 초대장을 그려요.",
-    "scene": "채린이가 놀이에 관심을 보이는 순간, 얼굴과 몸은 어디를 향하나요?",
-    "observation": "친구가 하고 싶은 것을 고를 수 있나요?",
-    "note": "채린이의 표정이나 몸짓을 보고, 채린이가 고를 수 있는 두 가지 놀이를 초대장에 그려요.",
-    "example": "",
-    "extraLinks": []
-  },
-  {
-    "id": "cinema-034",
-    "title": "꾸러기 천사들 · 인기만점 푸름이 이야기",
-    "original": "",
-    "url": "https://www.youtube.com/watch?v=U2X6snbSmNE",
-    "platform": "youtube",
-    "source": "EBS",
-    "route": "EBS놀이터 우정 편집 영상",
-    "gradeLabel": "초등 1~2학년",
-    "grades": [
-      "1",
-      "2"
-    ],
-    "code": "2바01-03",
-    "codes": [
-      "2바01-03"
-    ],
-    "group": 0,
-    "topic": "골고루 말 걸기",
-    "description": "푸름이에게 친구들의 관심이 모이는 이야기예요.",
-    "education": "그 친구에게 다가가는 나를 그리고, 함께 할 일을 묻는 말풍선을 달아요.",
-    "meta": "유튜브 · EBS · EBS놀이터 우정 편집 영상",
-    "minutes": 52.7,
-    "duration": "52분 42초",
-    "durationBand": "",
-    "rating": "",
-    "goal": "놀이에서 눈에 잘 띄지 않는 친구를 찾아 그 친구에게 건넬 말을 그림에 담아요.",
-    "before": "친구들이 한 사람을 둘러싸면 누구의 얼굴이 잘 안 보일까요?",
-    "during": "푸름이 곁에 있는 다른 친구 한 명을 골라 표정이나 몸짓을 그려요.",
-    "after": "그 친구에게 다가가는 나를 그리고, 함께 할 일을 묻는 말풍선을 달아요.",
-    "scene": "푸름이 곁에 있는 다른 친구 한 명을 골라 표정이나 몸짓을 그려요.",
-    "observation": "내가 말을 건넬 친구가 그림에서 보이나요?",
-    "note": "인기 있는 친구만 바라보는 순간을 찾아 옆 친구에게도 말을 건네는 장면으로 바꾼다.",
     "example": "",
     "extraLinks": []
   },
@@ -3052,7 +2826,7 @@ const films = [
     "id": "cinema-045",
     "title": "닥터 수스의 스니치 이야기",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81388349",
+    "url": "https://www.netflix.com/watch/81388349",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -3071,8 +2845,8 @@ const films = [
     "description": "몸에 난 표시 때문에 스니치들 사이에 경계가 생겨요.",
     "education": "모습이 다른 스니치들이 함께 노는 장면을 크게 그려요. 누구나 놀이에 낄 수 있는 규칙을 한 줄 쓰고 포스터에 제목을 붙여요.",
     "meta": "넷플릭스 · 넷플릭스 · 뮤지컬 스페셜",
-    "minutes": null,
-    "duration": "",
+    "minutes": 45,
+    "duration": "45분",
     "durationBand": "",
     "rating": "전체관람가",
     "goal": "겉모습으로 편을 가르지 않고 함께 놀 방법을 찾아요.",
@@ -3083,16 +2857,21 @@ const films = [
     "observation": "겉모습이 다른 친구도 같은 규칙으로 참여할 수 있나요?",
     "note": "2025 · 전체. 두 친구를 가르는 겉모습의 표시를 보고, 우리 반의 편 가르기를 줄일 놀이 규칙을 설계한다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://about.netflix.com/ko/news/netflix-and-dr-seuss-enterprises-five-animated-series-specials"
+      }
+    ]
   },
   {
     "id": "cinema-046",
     "title": "호튼!",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81388347",
+    "url": "https://www.netflix.com/watch/81507293",
     "platform": "netflix",
     "source": "넷플릭스",
-    "route": "넷플릭스에서 보기",
+    "route": "넷플릭스에서 1화 보기",
     "gradeLabel": "초등 1~2학년",
     "grades": [
       "1",
@@ -3125,10 +2904,10 @@ const films = [
     "id": "cinema-047",
     "title": "닥터 수스의 빨간 물고기, 파란 물고기",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81388359",
+    "url": "https://www.netflix.com/watch/81507318",
     "platform": "netflix",
     "source": "넷플릭스",
-    "route": "넷플릭스에서 보기",
+    "route": "넷플릭스에서 1화 보기",
     "gradeLabel": "초등 1~2학년",
     "grades": [
       "1",
@@ -3161,7 +2940,7 @@ const films = [
     "id": "cinema-048",
     "title": "엘리안과 빛나는 마법 모험",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81745658",
+    "url": "https://www.netflix.com/watch/81745658",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -3180,8 +2959,8 @@ const films = [
     "description": "엘리안이 마법에 걸린 부모님을 돕기 위해 모험을 떠나요.",
     "education": "가방을 그려 안에는 엘리안이 스스로 고를 수 있는 일을, 밖에는 어른들이 정할 일을 써요. 마지막 칸에는 엘리안을 응원하는 말을 적어요.",
     "meta": "넷플릭스 · 넷플릭스 · 장편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 110,
+    "duration": "110분",
     "durationBand": "long",
     "rating": "전체관람가",
     "goal": "엘리안이 스스로 정할 일과 어른들이 정할 일을 구별해요.",
@@ -3192,13 +2971,18 @@ const films = [
     "observation": "엘리안이 느낄 감정도 응원하는 말에 담겼나요?",
     "note": "2024 · 전체. 엘리안이 바꿀 수 있는 것과 어른들이 결정할 것을 나눈다. 가족 갈등을 다룬다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.netflix.com/tudum/spellbound"
+      }
+    ]
   },
   {
     "id": "cinema-049",
     "title": "오버 더 문",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/80214236",
+    "url": "https://www.netflix.com/watch/80214236",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -3217,8 +3001,8 @@ const films = [
     "description": "달에 가고 싶은 페이페이가 자기만의 비행 도전을 시작해요.",
     "education": "영화 속 장치를 그리고 내가 더하고 싶은 부분에는 별표를 해요. 장치가 달로 떠오르는 순간을 소리나 빛을 나타내는 말로 써요.",
     "meta": "넷플릭스 · 넷플릭스 · 장편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 100,
+    "duration": "100분",
     "durationBand": "long",
     "rating": "전체관람가",
     "goal": "영화 속 발명품을 살펴보고 내가 상상한 장치를 그려요.",
@@ -3229,13 +3013,18 @@ const films = [
     "observation": "영화에서 본 것과 내가 발명한 부분을 구별할 수 있나요?",
     "note": "2020 · 전체. 달에 갈 방법을 상상한 뒤 주인공의 발명 노트를 그림으로 재구성한다. 사별 소재 선시사.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Over_the_Moon_(2020_film)"
+      }
+    ]
   },
   {
     "id": "cinema-050",
     "title": "비보의 살아있는 모험",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81199052",
+    "url": "https://www.netflix.com/watch/81199052",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -3254,8 +3043,8 @@ const films = [
     "description": "비보가 노래에 담긴 마음을 전하러 길을 떠나요.",
     "education": "전하고 싶은 마음을 한 줄로 써요. 그 아래 동그라미 네 개를 그리고, 손뼉 칠 자리에는 짝, 쉴 자리에는 쉼이라고 써요.",
     "meta": "넷플릭스 · 넷플릭스 · 장편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 95,
+    "duration": "95분",
     "durationBand": "long",
     "rating": "전체관람가",
     "goal": "노래에 담긴 마음이 누구에게 어떻게 전해지는지 알아봐요.",
@@ -3266,13 +3055,18 @@ const films = [
     "observation": "내 마음을 담은 한 줄과 네 박자의 표시가 있나요?",
     "note": "2021 · 전체. 노래가 전하려는 마음을 찾아 가사 대신 리듬과 한 문장으로 표현한다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Vivo_(film)"
+      }
+    ]
   },
   {
     "id": "cinema-051",
     "title": "우리 함께 아웃백으로!",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81002813",
+    "url": "https://www.netflix.com/watch/81002813",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -3291,8 +3085,8 @@ const films = [
     "description": "사람들이 무섭다고 여기는 동물들이 호주의 아웃백으로 향해요.",
     "education": "그 동물이 자기 안내판을 고친다고 상상해요. 관찰한 행동을 담아 두 줄짜리 자기소개를 써요.",
     "meta": "넷플릭스 · 넷플릭스 · 장편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 96,
+    "duration": "96분",
     "durationBand": "long",
     "rating": "전체관람가",
     "goal": "동물의 행동을 살펴 처음 받은 인상을 다시 생각해요.",
@@ -3303,13 +3097,18 @@ const films = [
     "observation": "새 소개에 실제로 본 행동이 들어 있나요?",
     "note": "2021 · 전체. 무섭게 생겼다고 소개된 동물의 안내판을 관찰한 행동 중심으로 바꿔 쓴다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.netflix.com/tudum/back-to-the-outback"
+      }
+    ]
   },
   {
     "id": "cinema-052",
     "title": "마법 관리국과 비밀 요원들",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81267965",
+    "url": "https://www.netflix.com/watch/81267965",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -3327,8 +3126,8 @@ const films = [
     "description": "헨젤과 그레텔이 비밀 요원으로 함께 사건을 해결하러 나서요.",
     "education": "두 방법의 쓸모를 살린 새 작전을 그려요. 도움이 오갈 순간을 화살표 하나로 이어요.",
     "meta": "넷플릭스 · 넷플릭스 · 장편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 104,
+    "duration": "104분",
     "durationBand": "long",
     "rating": "전체관람가",
     "goal": "두 사람이 힘을 합쳐 해결한 일을 찾아요.",
@@ -3339,13 +3138,18 @@ const films = [
     "observation": "두 사람의 행동이 어떻게 서로를 돕는지 보이나요?",
     "note": "2021 · 전체. 헨젤과 그레텔의 서로 다른 해결 방법을 한 장의 작전도로 합친다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Secret_Magic_Control_Agency"
+      }
+    ]
   },
   {
     "id": "cinema-053",
     "title": "로빈 로빈",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81058433",
+    "url": "https://www.netflix.com/watch/81058433",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -3364,8 +3168,8 @@ const films = [
     "description": "생쥐 가족과 자란 작은 새 로빈이 자기가 잘할 수 있는 일을 찾아요.",
     "education": "로빈과 생쥐가 서로를 챙기는 순간을 가족사진처럼 크게 그려요. 사진 아래에는 누가 어떤 행동을 했는지 쓰고 사진 제목을 붙여요.",
     "meta": "넷플릭스 · 넷플릭스 · 단편·겨울",
-    "minutes": null,
-    "duration": "",
+    "minutes": 32,
+    "duration": "32분",
     "durationBand": "long",
     "rating": "전체관람가",
     "goal": "모습이 달라도 서로 가족처럼 돌보는 순간을 찾아요.",
@@ -3376,13 +3180,18 @@ const films = [
     "observation": "서로 다른 두 모습과 챙겨 주는 행동이 보이나요?",
     "note": "2021 · 전체. 새와 생쥐가 서로 돌보는 장면을 찾아 가족사진처럼 그리고 제목을 붙인다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Robin_Robin"
+      }
+    ]
   },
   {
     "id": "cinema-054",
     "title": "안젤라의 크리스마스",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/80230507",
+    "url": "https://www.netflix.com/watch/80230507",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -3401,8 +3210,8 @@ const films = [
     "description": "크리스마스 무렵 안젤라는 아기 예수를 따뜻하게 해 주고 싶어 해요.",
     "education": "안젤라가 되어 처음에 바랐던 일과 실제로 생긴 일을 한 줄씩 써요. 그때로 돌아간다면 먼저 무엇을 물어보고 싶은지도 적어요.",
     "meta": "넷플릭스 · 넷플릭스 · 단편·크리스마스",
-    "minutes": null,
-    "duration": "",
+    "minutes": 30,
+    "duration": "30분",
     "durationBand": "long",
     "rating": "전체관람가",
     "goal": "도와주고 싶은 마음과 그 행동이 가져온 결과를 살펴요.",
@@ -3413,13 +3222,18 @@ const films = [
     "observation": "바랐던 일과 일어난 일을 따로 살펴봤나요?",
     "note": "2018 · 전체. 안젤라가 따뜻하게 해 주고 싶었던 마음과 행동의 결과를 두 칸에 나누어 쓴다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://en.wikipedia.org/wiki/Angela's_Christmas"
+      }
+    ]
   },
   {
     "id": "cinema-055",
     "title": "내 친구 청소차의 크리스마스",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/81010807",
+    "url": "https://www.netflix.com/watch/81010807",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -3437,8 +3251,8 @@ const films = [
     "description": "행크와 청소차가 크리스마스 선물을 전하는 일을 도우려 해요.",
     "education": "세 칸에 선물이 출발하고 옮겨지고 도착하는 모습을 그려요. 칸마다 필요한 도움을 표시해요.",
     "meta": "넷플릭스 · 넷플릭스 · 시즌 특별편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 28,
+    "duration": "28분",
     "durationBand": "",
     "rating": "전체관람가",
     "goal": "선물을 옮길 때 누가 어디서 힘을 보탰는지 순서대로 그려요.",
@@ -3449,13 +3263,18 @@ const films = [
     "observation": "그림을 따라가면 누가 어디서 힘을 보탰는지 보이나요?",
     "note": "2020 · 전체. 선물이 출발하고 옮겨지고 도착할 때 누가 어떤 도움을 주는지 세 칸에 그린다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.justwatch.com/kr/영화/a-trash-truck-christmas"
+      }
+    ]
   },
   {
     "id": "cinema-056",
     "title": "기예르모 델토로의 피노키오",
     "original": "",
-    "url": "https://www.netflix.com/kr/title/80218455",
+    "url": "https://www.netflix.com/watch/80218455",
     "platform": "netflix",
     "source": "넷플릭스",
     "route": "넷플릭스에서 보기",
@@ -3473,8 +3292,8 @@ const films = [
     "description": "나무 인형 피노키오는 어른들의 명령을 마주하며 스스로 선택해요.",
     "education": "피노키오가 시키는 대로 했을 때와 다른 길을 골랐을 때의 결과를 한 줄씩 써요. 나라면 어느 쪽을 고를지 이유와 함께 적어요.",
     "meta": "넷플릭스 · 넷플릭스 · 장편·장면 선별",
-    "minutes": null,
-    "duration": "",
+    "minutes": 122,
+    "duration": "122분",
     "durationBand": "long",
     "rating": "전체관람가",
     "goal": "다른 사람이 시키는 일과 스스로 옳다고 여기는 일을 구별해요.",
@@ -3485,7 +3304,12 @@ const films = [
     "observation": "내가 고른 길이 다른 인물에게 어떤 영향을 줄지 생각했나요?",
     "note": "2022 · 전체. 명령을 따를 때와 다른 길을 고를 때의 결과를 예상해 쓴다. 전쟁·죽음 묘사로 선시사.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.netflix.com/tudum/guillermo-del-toros-pinocchio"
+      }
+    ]
   },
   {
     "id": "cinema-057",
@@ -3532,7 +3356,7 @@ const films = [
     "url": "https://www.disneyplus.com/ko-kr/browse/entity-2c539a37-28e3-4dce-b0e8-b4882fcbbc71",
     "platform": "disney",
     "source": "디즈니+",
-    "route": "디즈니+에서 보기",
+    "route": "디즈니+에서 1화 드림 팀 보기",
     "gradeLabel": "초등 3~5학년",
     "grades": [
       "3",
@@ -3548,8 +3372,8 @@ const films = [
     "description": "꿈 제작진이 라일리가 잠든 사이 한 편의 꿈을 만들어요.",
     "education": "같은 복도를 두 번 그려요. 빛과 소리를 다르게 정해 한 칸은 설레게, 한 칸은 으스스하게 연출해요.",
     "meta": "디즈니+ · 디즈니+ · 디즈니+ 시리즈·회차 선택",
-    "minutes": null,
-    "duration": "",
+    "minutes": 21,
+    "duration": "1화 드림 팀 · 21분",
     "durationBand": "",
     "rating": "",
     "goal": "빛과 소리를 바꿔 같은 장소가 서로 다른 분위기로 보이게 그려요.",
@@ -3560,7 +3384,12 @@ const films = [
     "observation": "복도 모양이 같아도 빛과 소리로 분위기가 달라졌나요?",
     "note": "꿈을 만드는 제작진의 역할을 살핀 뒤 같은 꿈을 무섭게 또는 즐겁게 연출하는 장면표를 짠다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://tv.apple.com/kr/episode/1화-드림-팀/umc.cmc.4qeu6mtontf6mkbxoalcrq5ry"
+      }
+    ]
   },
   {
     "id": "cinema-060",
@@ -3585,8 +3414,8 @@ const films = [
     "description": "아샤는 사람들의 소원을 누가 간직하고 결정하는지 고민해요.",
     "education": "첫 칸에 별을 그려 내 작은 소원을 써요. 다음 칸에는 그 소원을 떠올릴 때의 기분을, 마지막 칸에는 오늘 해 볼 일 하나를 적어요.",
     "meta": "디즈니+ · 디즈니+ · 디즈니+ 장편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 101,
+    "duration": "101분",
     "durationBand": "long",
     "rating": "",
     "goal": "소원을 누가 정하고 돌보면 좋을지 생각해요.",
@@ -3597,7 +3426,12 @@ const films = [
     "observation": "첫걸음이 오늘 내가 할 수 있는 일인가요?",
     "note": "소원을 맡기는 사람과 간직하는 사람의 선택을 비교하고 내 소원에 필요한 첫 행동을 적는다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-d376ee33-6f33-48cf-99bb-2132c3d8183f"
+      }
+    ]
   },
   {
     "id": "cinema-061",
@@ -3622,8 +3456,8 @@ const films = [
     "description": "우주 비행사 버즈는 임무를 해결하려는 과정에서 동료들과 함께하게 돼요.",
     "education": "버즈와 동료가 무전기로 나눌 말을 상상해요. 버즈가 부탁하는 말, 동료가 자기가 할 수 있는 일을 알려 주는 말, 두 사람이 정한 역할을 차례로 써요.",
     "meta": "디즈니+ · 디즈니+ · 디즈니+ 장편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 105,
+    "duration": "105분",
     "durationBand": "long",
     "rating": "",
     "goal": "혼자 해내는 일과 함께 해내는 일을 비교해요.",
@@ -3634,7 +3468,12 @@ const films = [
     "observation": "동료가 할 수 있는 일을 스스로 말할 차례가 있나요?",
     "note": "버즈가 혼자 해결하려는 순간에 멈춰, 팀원에게 부탁할 구체적인 일을 정한다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-9f16a71b-8f93-455e-8d40-ae72d3dde6f7"
+      }
+    ]
   },
   {
     "id": "cinema-062",
@@ -3659,8 +3498,8 @@ const films = [
     "description": "두 형제가 아버지와 다시 만날 기회를 따라 하루 동안 모험해요.",
     "education": "형이나 동생 중 한 사람이 되어 상대에게 편지를 써요. 앞의 두 줄에는 고마웠던 행동을 하나씩, 마지막 줄에는 그 행동 덕분에 달라진 점을 써요.",
     "meta": "디즈니+ · 디즈니+ · 디즈니+ 장편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 102,
+    "duration": "102분",
     "durationBand": "long",
     "rating": "",
     "goal": "형제가 서로에게 힘이 된 순간을 찾아요.",
@@ -3671,7 +3510,12 @@ const films = [
     "observation": "편지를 읽으면 어떤 행동에 고마웠는지 알 수 있나요?",
     "note": "형제가 서로에게 해 준 일을 증거로 모아 주인공에게 여행 끝 편지를 쓴다. 가족 상실 소재.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-8ae3cf63-a15a-465e-90d2-25fa32257894"
+      }
+    ]
   },
   {
     "id": "cinema-063",
@@ -3696,8 +3540,8 @@ const films = [
     "description": "집으로 돌아갈 길을 찾는 어린 공룡 알로는 낯선 길에서 스팟과 동행해요.",
     "education": "길 위에 발자국 세 개를 그리고 알로가 다시 움직이기까지의 순간을 채워요.",
     "meta": "디즈니+ · 디즈니+ · 디즈니+ 장편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 93,
+    "duration": "93분",
     "durationBand": "long",
     "rating": "",
     "goal": "무서워도 한 걸음 더 가도록 친구가 도운 순간을 찾아요.",
@@ -3708,7 +3552,12 @@ const films = [
     "observation": "친구가 한 일을 눈에 보이는 행동으로 그렸나요?",
     "note": "길을 잃은 인물이 겁을 느낄 때 곁에서 도운 행동을 찾는다. 홍수와 가족 상실 장면 선시사.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-00cf5fd3-e005-4e42-a50e-989b7c78003f"
+      }
+    ]
   },
   {
     "id": "cinema-064",
@@ -3733,8 +3582,8 @@ const films = [
     "description": "갈라진 땅을 되살리려는 라야는 서로를 믿기 어려운 사람들과 길을 함께해요.",
     "education": "영화가 끝난 다음 날 두 인물이 다시 만났다고 상상해요. 한 사람이 꺼낸 걱정, 둘이 정한 작은 약속, 그 약속을 지키는 마지막 장면을 글이나 그림으로 이어요.",
     "meta": "디즈니+ · 디즈니+ · 디즈니+ 장편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 115,
+    "duration": "115분",
     "durationBand": "long",
     "rating": "",
     "goal": "서로 믿기 어려울 때 누가 먼저 어떤 행동을 했는지 살펴요.",
@@ -3745,7 +3594,12 @@ const films = [
     "observation": "마지막 장면에서 두 사람이 약속을 어떻게 지켰는지 보이나요?",
     "note": "서로 믿지 못하는 두 집단이 다시 만날 때 먼저 제안할 작은 약속을 정한다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-72aceacd-23df-4fc2-89fb-0b9595a764ca"
+      }
+    ]
   },
   {
     "id": "cinema-065",
@@ -3770,8 +3624,8 @@ const films = [
     "description": "모아나는 섬을 떠나 바다를 건너며 길을 찾는 법을 배워요.",
     "education": "항해사가 되어 한 장면을 기록해요. 빛이나 물결의 느낌을 살린 한 문장을 넣어요.",
     "meta": "디즈니+ · 디즈니+ · 디즈니+ 장편·1편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 112,
+    "duration": "112분",
     "durationBand": "long",
     "rating": "",
     "goal": "모아나가 바다에서 무엇을 보고 어떻게 움직였는지 항해 일지에 담아요.",
@@ -3782,7 +3636,12 @@ const films = [
     "observation": "읽는 사람이 바다를 떠올릴 수 있는 말을 썼나요?",
     "note": "바다를 건너는 장면에서 자연의 신호와 길잡이를 찾아 항해 기록 한 장을 쓴다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-e8896bfa-1052-41f7-ae2e-00255d77cf05"
+      }
+    ]
   },
   {
     "id": "cinema-066",
@@ -3807,8 +3666,8 @@ const films = [
     "description": "괴물 도시의 공장에서 일하는 설리와 마이크는 한 아이를 만나며 도시를 움직이는 에너지를 새롭게 바라봐요.",
     "education": "두 방법의 영향을 나란히 적고 내가 공장장이라면 어떤 방법을 쓸지 이유와 함께 써요.",
     "meta": "디즈니+ · 디즈니+ · 디즈니+ 장편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 93,
+    "duration": "93분",
     "durationBand": "long",
     "rating": "",
     "goal": "누군가를 웃게 하는 일이 어떤 변화를 만드는지 찾아요.",
@@ -3819,7 +3678,12 @@ const films = [
     "observation": "아이와 일하는 괴물의 입장을 모두 살폈나요?",
     "note": "공장의 에너지 원천이 바뀌는 점에 주목해 누구에게 더 좋은 방법인지 비교한다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-3c90b85f-ba5e-4351-be87-e625d5706952"
+      }
+    ]
   },
   {
     "id": "cinema-067",
@@ -3844,8 +3708,8 @@ const films = [
     "description": "우승을 꿈꾸는 경주차 맥퀸은 결승선을 앞두고 다른 선수를 돕는 선택과 마주해요.",
     "education": "그 순간의 중계 문장을 세 줄로 써요. 마지막 줄은 등수판에 나오지 않는 행동을 전해요.",
     "meta": "디즈니+ · 디즈니+ · 디즈니+ 장편·1편",
-    "minutes": null,
-    "duration": "",
+    "minutes": 121,
+    "duration": "121분",
     "durationBand": "long",
     "rating": "",
     "goal": "맥퀸이 다른 선수를 위해 한 선택을 내 말로 중계해요.",
@@ -3856,7 +3720,12 @@ const films = [
     "observation": "중계 문장에 맥퀸이 한 행동과 그 행동을 응원하는 까닭이 들어 있나요?",
     "note": "결승선을 향하는 일과 다른 선수를 돕는 일이 충돌하는 장면에 새 경기 해설을 붙인다.",
     "example": "",
-    "extraLinks": []
+    "extraLinks": [
+      {
+        "label": "상영 시간 근거",
+        "url": "https://www.disneyplus.com/ko-kr/browse/entity-9c1b0ec2-2e4e-4717-89fb-bdf3a45523df"
+      }
+    ]
   }
 ];
 
@@ -4540,20 +4409,6 @@ const worksheetActivities = {
     ],
     "check": "내 질문에 두 사람이 각자 본 일을 이야기할 수 있나요?"
   },
-  "cinema-005": {
-    "value": "따돌림에 맞서는 곁의 친구",
-    "format": "design",
-    "output": "곁에 선 친구의 두 문장",
-    "opening": "무리 전체에 말을 꺼내기 어려울 때 한 사람에게 먼저 할 수 있는 일은 무엇일까요?",
-    "observe": "하편에서 무리의 요구가 누군가를 외롭게 하는 순간을 찾아요.",
-    "create": "그 장면 곁에 있는 친구가 되어 혼자인 아이에게 건넬 말과 도움을 줄 어른에게 상황을 알릴 말을 써요.",
-    "labels": [
-      "내가 본 행동",
-      "친구에게 조용히 할 말",
-      "어른에게 전할 내용"
-    ],
-    "check": "어른이 상황을 이해할 수 있도록 본 행동을 담았나요?"
-  },
   "cinema-006": {
     "value": "행동으로 알아보는 친구",
     "format": "compare",
@@ -4567,20 +4422,6 @@ const worksheetActivities = {
       "장면이 담긴 친구 소개"
     ],
     "check": "소개를 읽으면 친구가 무슨 일을 했는지 떠오르나요?"
-  },
-  "cinema-007": {
-    "value": "놀이 시간 조절",
-    "format": "storyboard",
-    "output": "딸깍! 다음 놀이 그림표",
-    "opening": "재미있는 놀이를 끝낼 때 어떤 말이 들리면 멈추기 쉬울까요?",
-    "observe": "스마트폰을 그만하자는 말이 나오는 때의 얼굴을 하나 골라 그려요.",
-    "create": "멈출 때 내가 할 말을 쓰고 화면을 끈 다음 하고 싶은 놀이를 그려요.",
-    "labels": [
-      "그때의 얼굴",
-      "멈출 때 할 말",
-      "다음 놀이"
-    ],
-    "check": "그림을 보며 내가 할 다음 행동을 말할 수 있나요?"
   },
   "cinema-009": {
     "value": "소속감과 자기소개",
@@ -4752,20 +4593,6 @@ const worksheetActivities = {
     ],
     "check": "깃발을 내린 뒤 두 사람이 이야기를 이어갈 수 있나요?"
   },
-  "cinema-021": {
-    "value": "우정에 거는 기대",
-    "format": "compare",
-    "output": "두 친구의 우정 사전",
-    "opening": "친한 친구라서 더 기대하게 되는 일은 무엇인가요?",
-    "observe": "유명이와 무명이가 친구에게 바라는 것이 드러난 말을 하나씩 찾아요.",
-    "create": "유명이와 무명이의 사전을 한 칸씩 맡아 써요. 두 사람의 말투로 각각 “친구란…” 뒤를 채우고, 두 풀이가 어떻게 같거나 다른지 적어요.",
-    "labels": [
-      "유명이의 풀이",
-      "무명이의 풀이",
-      "두 풀이를 읽고 발견한 점"
-    ],
-    "check": "두 풀이에 각 인물의 말이나 행동이 묻어나나요?"
-  },
   "cinema-022": {
     "value": "물건과 나의 선택",
     "format": "choice",
@@ -4780,76 +4607,6 @@ const worksheetActivities = {
     ],
     "check": "내 질문이 무슨 선택을 할지 한 번 더 생각하게 하나요?"
   },
-  "cinema-023": {
-    "value": "모르는 마음에 다가가기",
-    "format": "evidence",
-    "output": "1부에서 멈춘 질문 책갈피",
-    "opening": "마음이 쓰이는 사람에게 사정을 들을 때 어떤 말로 시작하면 좋을까요?",
-    "observe": "1부에서 아이들이 직접 보고 들은 일 하나와 그 일만으로 알 수 없는 점을 찾아요.",
-    "create": "그 장면에 꽂을 책갈피를 상상해요. 아이들이 본 일 하나, 아직 모르는 점 하나를 적어요. 선생님이 편할 때 대답할 수 있게 질문을 한 줄 써요.",
-    "labels": [
-      "아이들이 확인한 일",
-      "남은 궁금증",
-      "책갈피에 쓸 질문"
-    ],
-    "check": "상대가 자기 이야기를 언제 할지 선택할 수 있나요?"
-  },
-  "cinema-025": {
-    "value": "감각으로 그리는 기억",
-    "format": "poster",
-    "output": "여름 소리가 담긴 그림엽서",
-    "opening": "‘여름’이라는 말 없이 여름인 줄 알게 해 줄 소리는 무엇일까요?",
-    "observe": "같은 장면에서 눈에 들어온 빛이나 색 하나와 귀에 남은 소리 하나를 모아요.",
-    "create": "첫 칸에 여름 풍경을 그리고, 영화에서 들은 소리를 그림 속에 글자로 넣어요. 엽서를 받을 사람에게 장면의 느낌이 전해지도록 한 문장을 써요.",
-    "labels": [
-      "소리가 담긴 여름 풍경",
-      "장면에 어울리는 기분 낱말",
-      "엽서에 쓸 한 문장"
-    ],
-    "check": "내 글을 읽으면 장면의 소리와 풍경이 함께 떠오르나요?"
-  },
-  "cinema-026": {
-    "value": "곁을 내주는 위로",
-    "format": "design",
-    "output": "진주의 자리를 남겨 둔 쪽지",
-    "opening": "말하고 싶지 않은 날에도 반갑게 느껴질 도움은 어떤 모습일까요?",
-    "observe": "진주 곁을 내주는 말이나 행동을 하나 고르고 진주의 반응을 살펴요.",
-    "create": "그 장면에 놓을 쪽지를 써요. 함께할 일 하나와 진주가 편한 때를 고를 수 있는 말을 담아요.",
-    "labels": [
-      "곁을 내준 행동",
-      "내가 제안할 작은 일",
-      "진주가 고를 수 있는 말"
-    ],
-    "check": "진주의 마음을 내 마음대로 정하지 않고 썼나요?"
-  },
-  "cinema-028": {
-    "value": "대표의 약속과 책임",
-    "format": "compare",
-    "output": "반장 약속 확인표",
-    "opening": "선거 때 들은 약속이 지켜졌는지 무엇을 보면 알 수 있을까요?",
-    "observe": "선거 전에 아이들이 눈여겨본 점과 선거 뒤 반장이 실제로 한 일을 찾아요.",
-    "create": "반장을 뽑을 때 던질 질문 하나와 나중에 약속을 확인할 기준 하나를 짝지어요.",
-    "labels": [
-      "선거 전 눈길을 끈 점",
-      "선거 뒤 보인 행동",
-      "내 질문과 확인 기준"
-    ],
-    "check": "내 기준을 쓰면 누구에게나 같은 방법으로 물을 수 있나요?"
-  },
-  "cinema-029": {
-    "value": "서로에게 배우기",
-    "format": "design",
-    "output": "아빠와 아이의 거꾸로 시간표",
-    "opening": "어른이 아이에게 처음 배우는 수업이라면 무슨 과목일까요?",
-    "observe": "두 사람 가운데 누가 무엇을 배우는지 한 장면에서 살펴요.",
-    "create": "작품 속 두 사람에게 어울리는 수업을 하나씩 상상해요. 1교시와 2교시의 선생님을 바꾸고 어떤 도움을 주고받을지 써요.",
-    "labels": [
-      "장면 속 배움",
-      "1교시 아이 선생님",
-      "2교시 아빠 선생님"
-    ],
-    "check": "두 사람 모두 가르치고 배울 차례가 있나요?"
-  },
   "cinema-030": {
     "value": "같은 말의 다른 해석",
     "format": "compare",
@@ -4863,34 +4620,6 @@ const worksheetActivities = {
       "새 제목을 뒷받침하는 장면"
     ],
     "check": "두 사람이 보는 차이가 제목에 드러나나요?"
-  },
-  "cinema-033": {
-    "value": "놀이에 초대하기",
-    "format": "design",
-    "output": "채린이에게 건네는 초대장",
-    "opening": "혼자 놀이를 구경할 때 어떤 말을 들으면 반가울까요?",
-    "observe": "채린이가 놀이에 관심을 보이는 순간, 얼굴과 몸은 어디를 향하나요?",
-    "create": "놀고 싶은 친구가 고를 수 있게 두 가지 놀이 방법을 담은 초대장을 그려요.",
-    "labels": [
-      "채린이의 모습",
-      "첫 번째 놀이",
-      "두 번째 놀이"
-    ],
-    "check": "친구가 하고 싶은 것을 고를 수 있나요?"
-  },
-  "cinema-034": {
-    "value": "골고루 말 걸기",
-    "format": "storyboard",
-    "output": "화면 가장자리의 친구에게",
-    "opening": "친구들이 한 사람을 둘러싸면 누구의 얼굴이 잘 안 보일까요?",
-    "observe": "푸름이 곁에 있는 다른 친구 한 명을 골라 표정이나 몸짓을 그려요.",
-    "create": "그 친구에게 다가가는 나를 그리고, 함께 할 일을 묻는 말풍선을 달아요.",
-    "labels": [
-      "내가 찾은 친구",
-      "다가가는 나",
-      "건네는 한마디"
-    ],
-    "check": "내가 말을 건넬 친구가 그림에서 보이나요?"
   },
   "cinema-035": {
     "value": "감각으로 만나는 밤길",

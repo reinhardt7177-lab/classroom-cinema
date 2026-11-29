@@ -141,7 +141,7 @@ function renderCatalog() {
       && (group === '' || film.group === Number(group))
       && (!platform || film.platform === platform)
       && (!subject || subjects.includes(subject))
-      && (!duration || (film.minutes == null ? 'unknown' : film.minutes < 40 ? 'lesson' : 'long') === duration)
+      && (!duration || (film.minutes < 40 ? 'lesson' : 'long') === duration)
       && (!query || normalizeSearch(keywords.join(' ')).includes(query));
   });
   for (const button of $('#grade-filters').children) {
@@ -196,7 +196,7 @@ function openDetails(film) {
   const platform = platforms[film.platform];
   const activity = worksheetActivities[film.id];
   const meta = film.platform === 'youtube'
-    ? film.meta.split(' · ').slice(1).join(' · ')
+    ? [film.meta.split(' · ').slice(1).join(' · '), film.meta.includes(film.duration) ? '' : film.duration].filter(Boolean).join(' · ')
     : [platform.short, film.rating, film.duration].filter(Boolean).join(' · ');
   $('#detail-content').innerHTML = `
     <header class="detail-header">

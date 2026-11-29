@@ -15,7 +15,7 @@ def check_materials(films, activities):
     source = (ASSETS / "worksheets/pdfs.js").read_text(encoding="utf-8")
     bundle = loads(source.removeprefix("globalThis.classroomWorksheetPdfs = ").strip().removesuffix(";"))
     ids = {film["id"] for film in films}
-    assert len(films) == len(ids) == 102
+    assert len(films) == len(ids) == 92
     assert ids == set(activities) == set(bundle)
     for film in films:
         key = film["id"]
@@ -46,7 +46,7 @@ def check_classroom():
         page.on("pageerror", lambda error: errors.append(str(error)))
         page.goto((ROOT / "index.html").as_uri())
         cards = page.locator("#catalog .cover-button")
-        expect(cards).to_have_count(102)
+        expect(cards).to_have_count(92)
         films, activities = page.evaluate("[films, worksheetActivities]")
         check_materials(films, activities)
         board = browser.new_page()
@@ -74,7 +74,7 @@ def check_classroom():
                 board.evaluate("z => document.documentElement.style.zoom = z", zoom)
                 assert board.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
         board.close()
-        assert all(f["minutes"] is None or f["minutes"] >= 20 for f in films)
+        assert all(isinstance(f["minutes"], (int, float)) and f["minutes"] >= 20 and f["duration"] for f in films)
         assert all(f.get("durationBand") != "short" for f in films)
         assert all(f["platform"] in {"youtube", "netflix", "disney", "tving"} for f in films)
         assert {"piper", "bory", "cinema-008"}.isdisjoint(activities)
@@ -92,7 +92,7 @@ def check_classroom():
         sheet.locator('textarea[name="after"]').fill("두 친구에게 건네고 싶은 말을 적어요.")
         expect(sheet.locator("#paper .ws-project > p")).to_have_text("두 친구에게 건네고 싶은 말을 적어요.")
         sheet.close()
-        for grade, count in enumerate([8, 17, 36, 43, 31, 20], start=1):
+        for grade, count in enumerate([5, 14, 33, 36, 26, 16], start=1):
             page.locator(f'[data-grade="{grade}"]').click()
             expected = {film["id"] for film in films if str(grade) in film["grades"]}
             assert set(cards.evaluate_all("nodes => nodes.map(n => n.dataset.detail)")) == expected
@@ -130,4 +130,4 @@ def check_classroom():
 
 if __name__ == "__main__":
     check_classroom()
-    print("Verified 102 worksheets, six grade filters, topic filters, detail view, 200% layout and PDF download.")
+    print("Verified 92 worksheets, six grade filters, topic filters, detail view, 200% layout and PDF download.")
