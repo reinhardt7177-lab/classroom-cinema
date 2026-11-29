@@ -141,7 +141,7 @@ function renderCatalog() {
       && (group === '' || film.group === Number(group))
       && (!platform || film.platform === platform)
       && (!subject || subjects.includes(subject))
-      && (!duration || (film.minutes == null ? film.durationBand : film.minutes <= 15 ? 'short' : 'long') === duration)
+      && (!duration || (film.minutes == null ? 'unknown' : film.minutes < 40 ? 'lesson' : 'long') === duration)
       && (!query || normalizeSearch(keywords.join(' ')).includes(query));
   });
   for (const button of $('#grade-filters').children) {
