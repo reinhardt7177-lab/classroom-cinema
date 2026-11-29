@@ -15,7 +15,7 @@ def check_materials(films, activities):
     source = (ASSETS / "worksheets/pdfs.js").read_text(encoding="utf-8")
     bundle = loads(source.removeprefix("globalThis.classroomWorksheetPdfs = ").strip().removesuffix(";"))
     ids = {film["id"] for film in films}
-    assert len(films) == len(ids) == 92
+    assert len(films) == len(ids) == 112
     assert ids == set(activities) == set(bundle)
     for film in films:
         key = film["id"]
@@ -46,7 +46,7 @@ def check_classroom():
         page.on("pageerror", lambda error: errors.append(str(error)))
         page.goto((ROOT / "index.html").as_uri())
         cards = page.locator("#catalog .cover-button")
-        expect(cards).to_have_count(92)
+        expect(cards).to_have_count(112)
         films, activities = page.evaluate("[films, worksheetActivities]")
         check_materials(films, activities)
         board = browser.new_page()
@@ -130,4 +130,4 @@ def check_classroom():
 
 if __name__ == "__main__":
     check_classroom()
-    print("Verified 92 worksheets, six grade filters, topic filters, detail view, 200% layout and PDF download.")
+    print("Verified 112 worksheets, six grade filters, topic filters, detail view, 200% layout and PDF download.")
