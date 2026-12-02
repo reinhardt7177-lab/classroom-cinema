@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#15141d">
+  <meta name="theme-color" content="#141414">
   <title>교실극장 | 방학 전 플레이리스트</title>
   <link rel="stylesheet" href="styles.css">
   <script defer src="catalog.js"></script>
+  <script defer src="playback.js"></script>
   <link rel="stylesheet" href="worksheet.css">
   <script defer src="worksheet.js"></script>
   <script defer src="app.js"></script>
@@ -58,6 +59,16 @@
           <div class="select-filter"><label class="sr-only" for="subject-filter">교과</label><select id="subject-filter"><option value="">모든 교과</option></select></div>
           <div class="select-filter"><label class="sr-only" for="duration-filter">영상 길이</label><select id="duration-filter"><option value="">모든 길이</option><option value="lesson">20분 이상 · 40분 미만</option><option value="long">40분 이상</option></select></div>
         </div>
+        <details class="lesson-options">
+          <summary>수업 시간 · 학습지 활동 · 본편 확인 상태로 찾기</summary>
+          <div class="lesson-controls select-filter">
+            <label>수업 시간<select id="lesson-budget"><option value="">제한 없음</option><option value="40">40분 · 1차시</option><option value="80">80분 · 2차시</option><option value="120">120분 · 3차시</option></select></label>
+            <label>도입 시간<select id="intro-minutes"><option value="0">0분</option><option value="2" selected>2분</option><option value="5">5분</option><option value="10">10분</option></select></label>
+            <label>학습지 활동 시간<select id="activity-minutes"><option value="5">5분</option><option value="10" selected>10분</option><option value="15">15분</option><option value="20">20분</option></select></label>
+            <label>학습지 활동<select id="activity-filter"><option value="">모든 활동</option></select></label>
+            <label>본편 확인 상태<select id="playback-filter"><option value="">모든 확인 상태</option><option value="played">본편 시작 재생 확인</option><option value="subscription">로그인·구독 안내 확인</option><option value="listing">공식 작품 페이지 확인</option></select></label>
+          </div>
+        </details>
         <div class="results-row">
           <p id="results-count" role="status"></p>
           <button id="clear-filters" type="button" class="quiet-button" hidden>초기화</button>

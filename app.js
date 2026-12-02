@@ -10,6 +10,55 @@ const phases = [
   ['after', '감상 후'],
 ];
 const filterInputs = ['#search', '#group-filter', '#platform-filter', '#subject-filter', '#duration-filter'].map($);
+const lessonFields = ['#lesson-budget', '#intro-minutes', '#activity-minutes', '#activity-filter', '#playback-filter'].map($);
+const activityNames = {
+  comic4: '네 컷 만화', storyboard: '장면 이어 그리기', map: '지도 그리기',
+  sequel: '뒷이야기 상상하기', reading: '글 읽고 생각 쓰기', poster: '그림과 글로 전하기',
+  choice: '선택하고 이유 쓰기', compare: '비교해 보기', evidence: '장면에서 단서 찾기', design: '설계하고 제안하기',
+};
+
+function runtimeInfo(film) {
+  const record = playbackByUrl[filmUrl(film)];
+  const label = record?.duration || film.duration;
+  const amount = (unit) => Number(label.match(new RegExp('(\\d+)\\s*' + unit))?.[1] || 0);
+  return { label, seconds: amount('시간') * 3600 + amount('분') * 60 + amount('초') || film.minutes * 60, exact: label.includes('초') };
+}
+
+function lessonSeconds(film) {
+  return runtimeInfo(film).seconds + 60 * (Number($('#intro-minutes').value) + Number($('#activity-minutes').value));
+}
+
+function timeLeft(film, budget) {
+  return budget * 60 - lessonSeconds(film);
+}
+
+function minutesAndSeconds(seconds) {
+  const minutes = Math.floor(seconds / 60) + '분';
+  return seconds % 60 ? minutes + ' ' + seconds % 60 + '초' : minutes;
+}
+
+function remainingLabel(film, budget) {
+  const remaining = timeLeft(film, budget);
+  const time = minutesAndSeconds(Math.abs(remaining));
+  return (runtimeInfo(film).exact ? '' : '약 ') + time + (remaining >= 0 ? ' 남음' : ' 부족');
+}
+
+function playbackLabel(film) {
+  const record = playbackByUrl[filmUrl(film)];
+  if (!record) return '본편 링크 다시 확인 필요';
+  const labels = {
+    played: '본편 시작 재생 확인',
+    subscription: '로그인·구독 안내 확인 · 본편 재생 미확인',
+    listing: '공식 작품 페이지 확인 · 본편 재생 미확인',
+  };
+  return labels[record.status] || '본편 링크 다시 확인 필요';
+}
+
+const teacherPrompts = {
+  hoppers: '예를 들어 아이가 길을 연못 가장자리로 옮겨 그렸다면, 지도에서 사람과 동물이 이용할 곳을 각각 짚어 보게 해요. “비버가 계속 살 수 있는 곳을 왜 거기로 골랐어?” 다른 위치를 골라도 두 입장을 설명하면 인정해요.',
+  'our-world': '“선아, 같이 앉을래?”라고 쓴 아이에게 “어떤 표정이나 행동을 보고 그 말을 건네고 싶었어?”라고 물어요. 함께할 일을 제안했다면 초대하는 말은 달라도 좋아요.',
+  'lightning-cape': '“번개야, 한 번 더 해 봐!”라고 썼다면 “어느 장면의 번개에게 이 쪽지를 건네고 싶어?”라고 물어요. 글이 짧아도 그림에서 응원하고 싶은 순간을 찾아 설명하면 좋아요.',
+};
 const storageKey = 'classroom-cinema-v1';
 let storageAvailable = true;
 
@@ -54,6 +103,7 @@ function option(value, name) {
 }
 
 function createFilters() {
+  for (const [format, name] of Object.entries(activityNames)) $('#activity-filter').add(option(format, name));
   $('#curriculum-link').href = curriculumSource;
   groups.forEach((group, index) => $('#group-filter').add(option(index, group)));
   for (const [key, platform] of Object.entries(platforms)) {
@@ -77,7 +127,7 @@ function createFilters() {
     selectedGrade = button.dataset.grade;
     renderCatalog();
   });
-  for (const field of filterInputs) {
+  for (const field of [...filterInputs, ...lessonFields]) {
     field.addEventListener(field.type === 'search' ? 'input' : 'change', renderCatalog);
   }
 }
@@ -101,7 +151,8 @@ function filmCard(film, inShelf = false) {
     <div class="film-body">
       <${heading}><button type="button" class="title-button" data-detail="${film.id}">${escapeHtml(film.title)}</button></${heading}>
       <p class="film-meta"><span>${escapeHtml(film.gradeLabel)}</span><span>${escapeHtml(platforms[film.platform].short)}</span></p>
-      <p class="film-topic">${escapeHtml(film.topic)}</p>
+      <p class="film-topic">${escapeHtml(film.topic)} · ${escapeHtml(runtimeInfo(film).label)}</p>
+      ${!inShelf || !$('#lesson-budget').value ? '' : '<p class="film-topic">수업 시간 ' + remainingLabel(film, Number($('#lesson-budget').value)) + '</p>'}
     </div>
   </article>`;
 }
@@ -132,6 +183,9 @@ function updateShelfControls(track) {
 }
 
 function renderCatalog() {
+  const budget = Number($('#lesson-budget').value);
+  const format = $('#activity-filter').value;
+  const playbackStatus = $('#playback-filter').value;
   const [search, group, platform, subject, duration] = filterInputs.map((input) => input.value.trim());
   const query = normalizeSearch(search);
   const results = films.filter((film) => {
@@ -142,13 +196,16 @@ function renderCatalog() {
       && (!platform || film.platform === platform)
       && (!subject || subjects.includes(subject))
       && (!duration || (film.minutes < 40 ? 'lesson' : 'long') === duration)
+      && (!budget || timeLeft(film, budget) >= 0)
+      && (!format || worksheetActivities[film.id].format === format)
+      && (!playbackStatus || playbackByUrl[filmUrl(film)]?.status === playbackStatus)
       && (!query || normalizeSearch(keywords.join(' ')).includes(query));
   });
   for (const button of $('#grade-filters').children) {
     button.setAttribute('aria-pressed', String(button.dataset.grade === selectedGrade));
   }
   $('#results-count').textContent = `작품 ${results.length}편`;
-  $('#clear-filters').hidden = !(selectedGrade || search || group || platform || subject || duration);
+  $('#clear-filters').hidden = !(selectedGrade || search || group || platform || subject || duration || budget || format || playbackStatus || $('#intro-minutes').value !== '2' || $('#activity-minutes').value !== '10');
   const shelves = groups.map((name, index) => {
     const category = results.filter((film) => film.group === index);
     return category.length ? filmShelf(name, index, category) : '';
@@ -193,11 +250,17 @@ function pdfLink(film, label = '학습지 PDF 다운로드') {
 }
 
 function openDetails(film) {
+  const budget = Number($('#lesson-budget').value);
   const platform = platforms[film.platform];
   const activity = worksheetActivities[film.id];
-  const meta = film.platform === 'youtube'
-    ? [film.meta.split(' · ').slice(1).join(' · '), film.meta.includes(film.duration) ? '' : film.duration].filter(Boolean).join(' · ')
-    : [platform.short, film.rating, film.duration].filter(Boolean).join(' · ');
+  const runtime = runtimeInfo(film);
+  const totalSeconds = lessonSeconds(film);
+  const audit = playbackByUrl[filmUrl(film)];
+  const auditDate = audit?.checkedOn || playbackCheckedOn;
+  const guide = activity.guide || teacherPrompts[film.id];
+  const source = film.platform === 'youtube' ? film.source || film.meta.split(' · ')[0] : '';
+  const rating = !film.rating || film.rating === '교사 사전 확인' ? '관람등급 확인 필요' : film.rating;
+  const meta = [...new Set([platform.short, source, rating].filter(Boolean))].join(' · ');
   $('#detail-content').innerHTML = `
     <header class="detail-header">
       <img class="detail-image" src="assets/${film.id}.webp" width="640" height="360" alt="">
@@ -210,14 +273,42 @@ function openDetails(film) {
     <div class="detail-grid">
       <div class="detail-copy">
         <div class="detail-actions">
-          ${externalLink(filmUrl(film), film.route, 'button secondary')}
+          ${externalLink(filmUrl(film), film.route, 'button primary')}
           ${playlistButton(film, 'button soft')}
-          <span class="mobile-download"><button type="button" class="button secondary" data-worksheet-preview>학습지 미리보기</button></span>
+          <span class="mobile-download"><button type="button" class="button secondary" data-worksheet-preview>학습지 PDF 보기 · 받기</button></span>
         </div>
+        <div class="playback-record">
+          <p>${escapeHtml(playbackLabel(film))}</p>
+          ${audit ? '<small><time datetime="' + escapeHtml(auditDate) + '">' + escapeHtml(auditDate) + '</time> · 한국에서 로그인 없이 점검</small>' : ''}
+        </div>
+        <section class="lesson-timing">
+          <h3>수업 시간</h3>
+          <p class="timing-total"><strong>${runtime.exact ? '' : '약 '}${minutesAndSeconds(totalSeconds)}</strong> <span>· ${Math.ceil(totalSeconds / 2400)}차시 예상</span></p>
+          <dl class="timing-parts">
+            <div><dt>도입</dt><dd>${$('#intro-minutes').value}분</dd></div>
+            <div><dt>본편 감상</dt><dd>${escapeHtml(runtime.label)}</dd></div>
+            <div><dt>학습지 활동</dt><dd>${$('#activity-minutes').value}분</dd></div>
+          </dl>
+          <p class="timing-note">${budget ? '선택한 ' + budget + '분 수업에서 ' + remainingLabel(film, budget) : '한 차시 40분 기준'}</p>
+        </section>
         <section><h3>줄거리</h3><p>${escapeHtml(film.description)}</p></section>
-        <section><h3>교육 포인트</h3><p>${escapeHtml(film.education)}</p></section>
+        <section><h3>교육 포인트</h3>
+          <p><strong>배움 목표</strong> · ${escapeHtml(film.goal)}</p>
+          ${film.education !== activity.create && film.education !== film.goal ? '<p>' + escapeHtml(film.education) + '</p>' : ''}
+        </section>
+        <section class="lesson-flow"><h3>이 작품으로 하는 수업</h3>
+          <ol>${[['보기 전', activity.opening], ['보면서', activity.observe], ['본 뒤', activity.create]].map(([label, prompt]) =>
+            '<li><strong>' + label + '</strong><p>' + escapeHtml(prompt) + '</p></li>').join('')}</ol>
+        </section>
+        <details class="detail-guide"><summary>교사용 지도안 · 답을 이어 가는 질문</summary>
+          ${guide ? '<p>' + escapeHtml(guide) + '</p>' : ''}
+          <h4>활동지를 볼 때</h4><p>${escapeHtml(activity.check)}</p>
+          ${film.observation && film.observation !== activity.check ? '<p>' + escapeHtml(film.observation) + '</p>' : ''}
+          ${film.example ? '<h4>장면 해석 예시</h4><p>' + escapeHtml(film.example) + '</p>' : ''}
+          ${activity.storySource ? externalLink(activity.storySource, '작품 내용 확인 자료') : ''}
+        </details>
         <section><h3>성취기준</h3><div class="alignment">${standardBlock(film)}</div></section>
-        ${film.note ? `<section><h3>수업 전 확인</h3><p>${escapeHtml(film.note)}</p></section>` : ''}
+        ${film.note && film.note !== guide ? `<section><h3>수업 전 확인</h3><p>${escapeHtml(film.note)}</p></section>` : ''}
         <div class="detail-links">
           ${film.extraLinks.map(({ url, label }) => externalLink(url, label)).join('')}
           ${platform.terms ? externalLink(platform.terms, '상영과 이용 조건') : ''}
@@ -227,12 +318,12 @@ function openDetails(film) {
         <p class="worksheet-format">학습지 PDF 미리보기 · A4 한 장</p>
         <h3 id="detail-worksheet-heading" tabindex="-1">${escapeHtml(activity.output)}</h3>
         <p class="worksheet-value">핵심 가치 <strong>${escapeHtml(activity.value)}</strong></p>
+        ${pdfLink(film)}
         <a class="worksheet-page" href="assets/worksheets/${film.id}.pdf" target="_blank" rel="noopener noreferrer">
           <img src="assets/${film.id}-worksheet-preview.webp" width="893" height="1263" alt="${escapeHtml(film.title)} 감상 활동지 1페이지">
           <span>PDF 새 탭에서 크게 보기 <span aria-hidden="true">↗</span></span>
         </a>
         <div class="worksheet-actions">
-          ${pdfLink(film)}
           <a class="button secondary" href="worksheet.html?film=${encodeURIComponent(film.id)}" target="_blank" rel="noopener">HTML 학습지 열기</a>
           <button type="button" class="button secondary" data-worksheet="${film.id}">미리 보고 편집하기</button>
         </div>
@@ -303,14 +394,16 @@ function sheetContent() {
   return Object.fromEntries(fieldNames.map((name) => [name, draft[name].trim() || defaults[name]]));
 }
 
-function teacherNotes(film) {
+function teacherNotes(film, sheet) {
   const platform = platforms[film.platform];
   const activity = worksheetActivities[film.id];
+  const guide = activity.guide || teacherPrompts[film.id];
   return [
-    ['수업에서 볼 장면', film.scene],
-    ['수업 전 확인', film.note],
-    ['관찰 기준', film.observation],
+    ['수업에서 볼 장면', film.scene !== sheet.during && film.scene],
+    ['수업 전 확인', film.note !== guide && film.note],
+    ['관찰 기준', film.observation !== activity.check && film.observation],
     ['장면 해석 예시', film.example],
+    ['답을 이어 가는 질문', guide],
     ['활동 결과 확인', activity.check],
     ['수업 운영', film.grades.some((grade) => grade === '1' || grade === '2')
       ? '질문을 읽어 주세요. 글쓰기가 아직 어려운 학생은 빈칸에 그림이나 낱말로 답할 수 있어요.'
@@ -344,7 +437,7 @@ function renderPaper() {
         <p>${escapeHtml(sheet[key])}</p>
       </section>`).join('')}
     <div class="teacher-notes">
-      ${teacherNotes(film).map(([label, value]) => `<section><h3>${label}</h3><p>${escapeHtml(value)}</p></section>`).join('')}
+      ${teacherNotes(film, sheet).map(([label, value]) => `<section><h3>${label}</h3><p>${escapeHtml(value)}</p></section>`).join('')}
       <p class="teacher-reminder">문항을 수정했다면 관찰 기준과 활동 결과 확인 질문도 함께 조정해 주세요.</p>
     </div>
     <footer class="paper-footer">
@@ -382,7 +475,7 @@ function downloadMarkdown() {
     }
   }
   if (teacher) {
-    for (const [label, value] of teacherNotes(film)) output.push(`## ${label}`, '', value, '');
+    for (const [label, value] of teacherNotes(film, sheet)) output.push(`## ${label}`, '', value, '');
     output.push('문항을 수정했다면 관찰 기준과 활동 결과 확인 질문도 함께 조정해 주세요.', '');
     output.push(`[교육과정 원문](${curriculumSource}) · [작품 공식 페이지](${filmUrl(film)})`);
     if (platforms[film.platform].terms) output.push(`[상영 조건](${platforms[film.platform].terms})`);
@@ -463,6 +556,10 @@ groups.forEach((label, index) => {
 $('#clear-filters').addEventListener('click', () => {
   selectedGrade = '';
   for (const field of filterInputs) field.value = '';
+  for (const field of lessonFields) {
+    const initial = [...field.options].find((item) => item.defaultSelected) || field.options[0];
+    field.value = initial.value;
+  }
   renderCatalog();
   $('#search').focus();
 });

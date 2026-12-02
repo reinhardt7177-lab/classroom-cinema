@@ -38,6 +38,12 @@
 .ws-reading .ws-slot:last-child,.ws-sequel .ws-slot:last-child{grid-column:1/-1}
 .ws-reading .ws-slot,.ws-sequel .ws-slot{background:repeating-linear-gradient(to top,transparent 0 26px,#d6e1da 26px 27px)}
 .ws-reading .ws-slot b,.ws-sequel .ws-slot b{background:white}
+.ws-workshop.ws-map .ws-slot:first-child { width:100%; min-height:135px; background:radial-gradient(circle,#c4b9bd .7px,transparent .9px) 4px 4px/16px 16px; }
+.ws-workshop.ws-map .ws-slot:first-child b,.ws-workshop.ws-design .ws-slot:first-child b { background:white; }
+.ws-workshop.ws-design .ws-slot:first-child { border:2px solid var(--edge); background:radial-gradient(circle,#b5c9d3 .7px,transparent .9px) 3px 3px/14px 14px; }
+.ws-workshop.ws-poster .ws-slot:first-child { border:3px double var(--edge); }
+.ws-workshop.ws-comic4 .ws-slot em { background:var(--ink); color:white; }
+.ws-workshop.ws-compare .ws-slot:last-child { border-top:3px double var(--edge); }
 .ws-check{margin:13px 0 8px}.ws-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:1px dashed var(--edge);padding-top:6px;font-size:12px}
 @media screen{
 @container(max-width:480px){.ws-poster .ws-slots{grid-template-rows:auto}}
